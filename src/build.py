@@ -6,7 +6,7 @@ from pathlib import Path
 
 SRC = Path(__file__).parent
 ROOT = SRC.parent
-SITE = "https://nebojsavukic.github.io/konsultacije/"
+SITE = "https://nebojsavukic.github.io/portfolio/"
 LANGS = {"en": "", "de": "de/", "sr": "sr/"}
 NAMES = {"en": "English", "de": "Deutsch", "sr": "Srpski"}
 
