@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="sr-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nebojša Vukić, portfolio</title>
-<meta name="description" content="Kratki AI video-snimci, aplikacije, sajtovi i igrice. Autor: Nebojša Vukić.">
+<meta name="description" content="Kratki AI video-snimci, aplikacije, automatizacija, sajtovi i igrice. Autor: Nebojša Vukić.">
 <meta property="og:title" content="Nebojša Vukić, portfolio">
-<meta property="og:description" content="Kratki AI video-snimci, aplikacije, sajtovi i igrice. Autor: Nebojša Vukić.">
+<meta property="og:description" content="Kratki AI video-snimci, aplikacije, automatizacija, sajtovi i igrice. Autor: Nebojša Vukić.">
 <meta property="og:url" content="https://nebojsavukic.github.io/portfolio/sr/">
 <meta property="og:image" content="https://nebojsavukic.github.io/portfolio/bear.jpg">
 <link rel="alternate" hreflang="en" href="https://nebojsavukic.github.io/portfolio/">
@@ -14,8 +14,8 @@
 </head><body>
 <div class="bar"><a class="me" href="#top">Nebojša Vukić</a><nav class="lang" aria-label="Jezik"><a href="../" hreflang="en" lang="en">English</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../sr/" hreflang="sr" lang="sr" aria-current="page">Srpski</a></nav></div>
 <header id="top"><div><h1>Poslao sam medveda u kozmetički salon.</h1>
-<p>Ja sam Nebojša Vukić. Pravim kratke AI video-snimke, od ideje i scenarija do montaže, zvuka i titlova. Pravim i aplikacije, sajtove i igrice za pregledač.</p>
-<nav><a href="#films">Pogledaj video-snimke</a><a href="#apps">Aplikacije i sajtovi</a><a href="#games">Igraj igrice</a></nav></div>
+<p>Ja sam Nebojša Vukić. Pravim kratke AI video-snimke, od ideje i scenarija do montaže, zvuka i titlova. Pravim i aplikacije koje preuzimaju rutinski posao, sajtove i igrice za pregledač.</p>
+<nav><a href="#films">Pogledaj video-snimke</a><a href="#app">Aplikacija za dokumenta</a><a href="#automation">Automatizacija</a><a href="#sites">Sajtovi</a><a href="#games">Igraj igrice</a></nav></div>
 <img src="../bear.jpg" alt="Krupni kadar iznenađenog mrkog medveda u roze salonu"></header>
 <main>
 <section class="band" id="films"><h2>Pet kratkih filmova</h2><p class="say">Svih pet su moje ideje, napravljene uz pomoć AI-ja i bez naručioca. Pekara i marka čaja su izmišljene. Uključi zvuk.</p>
@@ -26,10 +26,19 @@
 <article><video controls playsinline preload="none" poster="../hushleaf.jpg" src="../hushleaf.mp4" aria-label="Hushleaf, reklama za čaj"></video><h3>Hushleaf, reklama za čaj</h3><p>Doručak lebdi u vazduhu dok ona ne zastane na minut. Cilj je bila prava reklama za marku koja ne postoji.</p><p class="how">Ime na kutiji je moralo da ostane čitljivo dok se kamera kreće.</p><a href="https://youtube.com/shorts/lAv27VYx7jA">Pogledaj na YouTube-u</a></article>
 <article><video controls playsinline preload="none" poster="../star.jpg" src="../star.mp4" aria-label="Kradljivac zvezda"></video><h3>Kradljivac zvezda</h3><p>Neko krade zvezde, a stari noćni čuvar prati trag. Animirana priča od dvadeset sekundi.</p><p class="how">Cilj je bio da dva lika ostanu ista iz kadra u kadar.</p><a href="https://youtube.com/shorts/XVtqQb4OelI">Pogledaj na YouTube-u</a></article>
 </div></section>
-<section class="band alt" id="apps"><h2>Aplikacije i sajtovi</h2>
+<section class="band alt" id="app"><h2>Aplikacija koja zna koja dokumenta fale</h2><p class="say">Kancelarija koja pomaže ljudima da se prijave za posao u inostranstvu skuplja mnogo dokumenata po osobi. Stižu jedan po jedan, kao skenovi sa nejasnim imenima. Moja aplikacija pokazuje sve dosijee na jednom mestu i preuzima razvrstavanje i podsećanje.</p>
 <div class="app"><a href="documents/"><img src="../documents-sr.jpg" width="1200" height="580" alt="Spisak četiri izmišljena kandidata sa statusom u boji i jedan otvoren dosije"></a>
-<div><h3><a href="documents/">Koja dokumenta još fale?</a></h3><p>Aplikacija za kancelarije koje skupljaju dokumenta od mnogo kandidata. AI razvrstava fajlove i pokazuje šta ne štima. Odlučuje čovek.</p><p class="how">Isprobaj je sa četiri izmišljena kandidata.</p></div></div>
-<p class="say" style="margin-top:56px">Sajtovi su moji primeri, nisu rađeni po narudžbini. Pravio sam ih uz Claude.</p>
+<div><p>Ovde možeš da isprobaš malu kopiju aplikacije. Četiri kandidata i njihova dokumenta su izmišljeni.</p><nav><a href="documents/">Isprobaj aplikaciju</a></nav></div></div>
+<div class="split"><div><h3>Ovo aplikacija radi sama</h3><ul><li>Čita svaki novi fajl i predlaže šta je to.</li><li>Označava šta neko treba da pogleda, na primer isteklo uverenje.</li><li>Podseća kandidata mejlom kad nešto fali, najviše tri puta.</li><li>Čuva staru verziju kad stigne nova.</li></ul></div>
+<div><h3>Ovo radi čovek</h3><ul><li>Potvrđuje ono što AI predloži.</li><li>Prihvata dokument ili ga traži ponovo.</li><li>Štampa gotov dosije kao jedan PDF sa sadržajem.</li></ul></div></div></section>
+<section class="band" id="automation"><h2>Automatizacija</h2><p class="say">Četiri rutinska posla koja moji projekti preuzimaju.</p>
+<dl class="auto">
+<div><dt>Stigne fajl</dt><dd>AI ga pročita, predloži ime i označi ono što ne štima. Zatim čeka da čovek potvrdi.<span class="how">Aplikacija za dokumenta</span></dd></div>
+<div><dt>Fali dokument</dt><dd>Kandidat dobija podsetnik mejlom. Posle tri podsetnika slanje prestaje.<span class="how">Aplikacija za dokumenta</span></dd></div>
+<div><dt>Jelo je rasprodato</dt><dd>Jedan dodir u administraciji i meni otvoren na telefonu gosta sam se osveži, najčešće za 20 sekundi.<span class="how">QR meni za restorane, moj projekat, još nije javan</span></dd></div>
+<div><dt>Svake noći</dt><dd>Baza se kopira, šifruje i čuva 90 dana. Svih 114 noćnih kopiranja od 5. septembra do 28. decembra 2026. je uspelo. Isprobano je i vraćanje kopije u praznu bazu.<span class="how">QR meni za restorane, moj projekat, još nije javan</span></dd></div>
+</dl></section>
+<section class="band alt" id="sites"><h2>Sajtovi</h2><p class="say">Sajtovi su moji primeri, nisu rađeni po narudžbini. Pravio sam ih uz Claude.</p>
 <div class="sites">
 <article><img src="../ograda.jpg" alt="Dvorište u 3D-u sa kućom, zelenom ogradom i kapijom"><h3><a href="https://nebojsavukic.github.io/sztr-filipovic/">SZTR Filipović u 3D-u</a></h3><p>Proizvođač ograda iz Kragujevca. Ograda se sklapa dok skroluješ, a možeš da biraš između tri vrste. Dvorište je modelovano u Blenderu.</p></article>
 <article><img src="../galaterija.jpg" alt="Početna strana sajta Gelateria Déjà Vu"><h3><a href="https://nebojsavukic.github.io/galaterija/">Gelateria Déjà Vu</a></h3><p>Poslastičarnica sladoleda u Feldbahu, u Austriji. Cilj je bio sajt koji gosti čitaju na nemačkom, engleskom ili hrvatskom.</p></article>

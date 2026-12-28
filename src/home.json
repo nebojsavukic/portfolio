@@ -10,9 +10,9 @@
   "sr": "Nebojša Vukić, portfolio"
  },
  "description": {
-  "en": "Short AI videos, apps, websites and browser games by Nebojša Vukić.",
-  "de": "Kurze KI-Videos, Apps, Websites und Browserspiele von Nebojša Vukić.",
-  "sr": "Kratki AI video-snimci, aplikacije, sajtovi i igrice. Autor: Nebojša Vukić."
+  "en": "Short AI videos, apps, automation, websites and browser games by Nebojša Vukić.",
+  "de": "Kurze KI-Videos, Apps, Automatisierung, Websites und Browserspiele von Nebojša Vukić.",
+  "sr": "Kratki AI video-snimci, aplikacije, automatizacija, sajtovi i igrice. Autor: Nebojša Vukić."
  },
  "language": {
   "en": "Language",
@@ -25,19 +25,14 @@
   "sr": "Poslao sam medveda u kozmetički salon."
  },
  "intro": {
-  "en": "I'm Nebojša Vukić. I make short AI videos, from the idea and script to the edit, sound and captions, and I build apps, websites and browser games.",
-  "de": "Ich bin Nebojša Vukić. Ich mache kurze KI-Videos, von der Idee und dem Drehbuch bis zu Schnitt, Ton und Untertiteln. Außerdem baue ich Apps, Websites und Browserspiele.",
-  "sr": "Ja sam Nebojša Vukić. Pravim kratke AI video-snimke, od ideje i scenarija do montaže, zvuka i titlova. Pravim i aplikacije, sajtove i igrice za pregledač."
+  "en": "I'm Nebojša Vukić. I make short AI videos, from the idea and script to the edit, sound and captions. I also build apps that take over routine work, websites and browser games.",
+  "de": "Ich bin Nebojša Vukić. Ich mache kurze KI-Videos, von der Idee und dem Drehbuch bis zu Schnitt, Ton und Untertiteln. Außerdem baue ich Apps, die Routinearbeit abnehmen, Websites und Browserspiele.",
+  "sr": "Ja sam Nebojša Vukić. Pravim kratke AI video-snimke, od ideje i scenarija do montaže, zvuka i titlova. Pravim i aplikacije koje preuzimaju rutinski posao, sajtove i igrice za pregledač."
  },
  "nav_films": {
   "en": "Watch the videos",
   "de": "Videos ansehen",
   "sr": "Pogledaj video-snimke"
- },
- "nav_apps": {
-  "en": "Apps and websites",
-  "de": "Apps und Websites",
-  "sr": "Aplikacije i sajtovi"
  },
  "nav_games": {
   "en": "Play the games",
@@ -124,25 +119,20 @@
   "de": "Das Ziel war, zwei Figuren von Einstellung zu Einstellung gleich zu halten.",
   "sr": "Cilj je bio da dva lika ostanu ista iz kadra u kadar."
  },
- "apps_h": {
-  "en": "Apps and websites",
-  "de": "Apps und Websites",
-  "sr": "Aplikacije i sajtovi"
- },
  "doc_t": {
-  "en": "Which documents are still missing?",
-  "de": "Welche Unterlagen fehlen noch?",
-  "sr": "Koja dokumenta još fale?"
+  "en": "The app that knows which documents are missing",
+  "de": "Die App, die weiß, welche Unterlagen fehlen",
+  "sr": "Aplikacija koja zna koja dokumenta fale"
  },
  "doc_goal": {
-  "en": "An app for offices that collect documents from many applicants. AI sorts the files and points out what looks wrong. A person decides.",
-  "de": "Eine App für Büros, die Unterlagen von vielen Bewerbern sammeln. Die KI ordnet die Dateien und zeigt, was nicht stimmt. Ein Mensch entscheidet.",
-  "sr": "Aplikacija za kancelarije koje skupljaju dokumenta od mnogo kandidata. AI razvrstava fajlove i pokazuje šta ne štima. Odlučuje čovek."
+  "en": "An office that helps people apply for work abroad collects many documents per person. They arrive one by one, as scans with unclear names. I built an app that shows every file at a glance and takes over the sorting and the reminders.",
+  "de": "Ein Büro, das Menschen bei der Bewerbung im Ausland hilft, sammelt pro Person viele Unterlagen. Sie kommen einzeln, als Scans mit unklaren Namen. Meine App zeigt alle Akten auf einen Blick und übernimmt das Sortieren und Erinnern.",
+  "sr": "Kancelarija koja pomaže ljudima da se prijave za posao u inostranstvu skuplja mnogo dokumenata po osobi. Stižu jedan po jedan, kao skenovi sa nejasnim imenima. Moja aplikacija pokazuje sve dosijee na jednom mestu i preuzima razvrstavanje i podsećanje."
  },
  "doc_how": {
-  "en": "Try it with four invented applicants.",
-  "de": "Zum Ausprobieren mit vier erfundenen Personen.",
-  "sr": "Isprobaj je sa četiri izmišljena kandidata."
+  "en": "You can try a small replica here. The four applicants and their documents are invented.",
+  "de": "Hier gibt es einen kleinen Nachbau zum Ausprobieren. Die vier Personen und ihre Unterlagen sind erfunden.",
+  "sr": "Ovde možeš da isprobaš malu kopiju aplikacije. Četiri kandidata i njihova dokumenta su izmišljeni."
  },
  "doc_alt": {
   "en": "List of four invented applicants with a coloured status, next to one open file",
@@ -293,5 +283,135 @@
   "en": "The voice is generated too. In English, with German captions.",
   "de": "Auch die Stimme ist generiert. Auf Englisch, mit deutschen Untertiteln.",
   "sr": "I glas je generisan. Na engleskom je, sa nemačkim titlovima."
+ },
+ "nav_doc": {
+  "en": "Document app",
+  "de": "App für Unterlagen",
+  "sr": "Aplikacija za dokumenta"
+ },
+ "nav_auto": {
+  "en": "Automation",
+  "de": "Automatisierung",
+  "sr": "Automatizacija"
+ },
+ "nav_sites": {
+  "en": "Websites",
+  "de": "Websites",
+  "sr": "Sajtovi"
+ },
+ "doc_try": {
+  "en": "Try the app",
+  "de": "App ausprobieren",
+  "sr": "Isprobaj aplikaciju"
+ },
+ "doc_self_h": {
+  "en": "The app does this by itself",
+  "de": "Das macht die App von selbst",
+  "sr": "Ovo aplikacija radi sama"
+ },
+ "doc_self1": {
+  "en": "It reads each new file and suggests what it is.",
+  "de": "Sie liest jede neue Datei und schlägt vor, was es ist.",
+  "sr": "Čita svaki novi fajl i predlaže šta je to."
+ },
+ "doc_self2": {
+  "en": "It marks what someone should look at, such as an expired certificate.",
+  "de": "Sie markiert, was jemand ansehen sollte, etwa eine abgelaufene Bescheinigung.",
+  "sr": "Označava šta neko treba da pogleda, na primer isteklo uverenje."
+ },
+ "doc_self3": {
+  "en": "It reminds the applicant by e-mail when something is missing, three times at most.",
+  "de": "Sie erinnert die Person per E-Mail, wenn etwas fehlt, höchstens dreimal.",
+  "sr": "Podseća kandidata mejlom kad nešto fali, najviše tri puta."
+ },
+ "doc_self4": {
+  "en": "It keeps the old version when a new one arrives.",
+  "de": "Sie behält die alte Version, wenn eine neue kommt.",
+  "sr": "Čuva staru verziju kad stigne nova."
+ },
+ "doc_person_h": {
+  "en": "A person does this",
+  "de": "Das macht ein Mensch",
+  "sr": "Ovo radi čovek"
+ },
+ "doc_person1": {
+  "en": "Confirms what the AI suggests.",
+  "de": "Bestätigt, was die KI vorschlägt.",
+  "sr": "Potvrđuje ono što AI predloži."
+ },
+ "doc_person2": {
+  "en": "Accepts a document or asks for it again.",
+  "de": "Nimmt ein Dokument an oder fordert es neu an.",
+  "sr": "Prihvata dokument ili ga traži ponovo."
+ },
+ "doc_person3": {
+  "en": "Prints the finished file as one PDF with a table of contents.",
+  "de": "Druckt die fertige Akte als ein PDF mit Inhaltsverzeichnis.",
+  "sr": "Štampa gotov dosije kao jedan PDF sa sadržajem."
+ },
+ "auto_h": {
+  "en": "Automation",
+  "de": "Automatisierung",
+  "sr": "Automatizacija"
+ },
+ "auto_p": {
+  "en": "Four pieces of routine work that my projects take over.",
+  "de": "Vier Routineaufgaben, die meine Projekte übernehmen.",
+  "sr": "Četiri rutinska posla koja moji projekti preuzimaju."
+ },
+ "auto1_t": {
+  "en": "A file arrives",
+  "de": "Eine Datei kommt an",
+  "sr": "Stigne fajl"
+ },
+ "auto1": {
+  "en": "AI reads it, suggests a name and marks anything that looks wrong. Then it waits for a person to confirm.",
+  "de": "Die KI liest sie, schlägt einen Namen vor und markiert, was nicht stimmt. Dann wartet sie auf die Bestätigung durch einen Menschen.",
+  "sr": "AI ga pročita, predloži ime i označi ono što ne štima. Zatim čeka da čovek potvrdi."
+ },
+ "auto2_t": {
+  "en": "A document is missing",
+  "de": "Ein Dokument fehlt",
+  "sr": "Fali dokument"
+ },
+ "auto2": {
+  "en": "The applicant gets a reminder by e-mail. After three reminders it stops.",
+  "de": "Die Person bekommt eine Erinnerung per E-Mail. Nach drei Erinnerungen ist Schluss.",
+  "sr": "Kandidat dobija podsetnik mejlom. Posle tri podsetnika slanje prestaje."
+ },
+ "auto3_t": {
+  "en": "A dish is sold out",
+  "de": "Ein Gericht ist aus",
+  "sr": "Jelo je rasprodato"
+ },
+ "auto3": {
+  "en": "One tap in the admin area, and the menu open on a guest’s phone updates itself, usually within 20 seconds.",
+  "de": "Ein Tipp in der Verwaltung, und die Speisekarte am Handy des Gastes aktualisiert sich selbst, meist innerhalb von 20 Sekunden.",
+  "sr": "Jedan dodir u administraciji i meni otvoren na telefonu gosta sam se osveži, najčešće za 20 sekundi."
+ },
+ "auto4_t": {
+  "en": "Every night",
+  "de": "Jede Nacht",
+  "sr": "Svake noći"
+ },
+ "auto4": {
+  "en": "The database is copied, encrypted and kept for 90 days. All 114 nightly runs from 5 September to 28 December 2026 succeeded. I also tested restoring a copy to an empty database.",
+  "de": "Die Datenbank wird kopiert, verschlüsselt und 90 Tage aufbewahrt. Alle 114 nächtlichen Läufe vom 5. September bis 28. Dezember 2026 waren erfolgreich. Auch das Wiederherstellen in einer leeren Datenbank ist getestet.",
+  "sr": "Baza se kopira, šifruje i čuva 90 dana. Svih 114 noćnih kopiranja od 5. septembra do 28. decembra 2026. je uspelo. Isprobano je i vraćanje kopije u praznu bazu."
+ },
+ "auto_doc": {
+  "en": "Document app",
+  "de": "App für Unterlagen",
+  "sr": "Aplikacija za dokumenta"
+ },
+ "auto_menu": {
+  "en": "QR menu for restaurants, my own project, not public yet",
+  "de": "QR-Speisekarte für Restaurants, eigenes Projekt, noch nicht öffentlich",
+  "sr": "QR meni za restorane, moj projekat, još nije javan"
+ },
+ "sites_h": {
+  "en": "Websites",
+  "de": "Websites",
+  "sr": "Sajtovi"
  }
 }
