@@ -29,3 +29,6 @@ video{width:100%;aspect-ratio:9/16;background:#000;display:block}
 .app{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(20px,4vw,56px);align-items:center;margin-top:36px}
 .app img{width:100%;height:auto;display:block}.app>div{display:grid;gap:12px}
 @media(max-width:760px){.app{grid-template-columns:1fr}}
+.lead{grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;margin:36px 0 clamp(36px,5vw,64px)}
+.lead>div{display:grid;gap:14px;max-width:46ch}.lead h3{font-size:clamp(28px,3.4vw,42px);line-height:1.08}
+@media(max-width:760px){.lead{grid-template-columns:1fr;max-width:420px}}

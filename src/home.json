@@ -50,14 +50,14 @@
   "sr": "Krupni kadar iznenađenog mrkog medveda u roze salonu"
  },
  "films_h": {
-  "en": "Four short films",
-  "de": "Vier kurze Filme",
-  "sr": "Četiri kratka filma"
+  "en": "Five short films",
+  "de": "Fünf kurze Filme",
+  "sr": "Pet kratkih filmova"
  },
  "films_p": {
   "en": "Each one is my own concept, made with AI and without a client. The bakery and the tea brand are invented. Turn the sound on.",
-  "de": "Alle vier sind eigene Konzepte, mit KI und ohne Auftrag gemacht. Die Bäckerei und die Teemarke sind erfunden. Am besten mit Ton ansehen.",
-  "sr": "Sva četiri su moje ideje, napravljena uz pomoć AI-ja i bez naručioca. Pekara i marka čaja su izmišljene. Uključi zvuk."
+  "de": "Alle fünf sind eigene Konzepte, mit KI und ohne Auftrag gemacht. Die Bäckerei und die Teemarke sind erfunden. Am besten mit Ton ansehen.",
+  "sr": "Svih pet su moje ideje, napravljene uz pomoć AI-ja i bez naručioca. Pekara i marka čaja su izmišljene. Uključi zvuk."
  },
  "watch": {
   "en": "Watch on YouTube",
@@ -278,5 +278,20 @@
   "en": "A fence maker in Kragujevac, Serbia. The fence builds itself as you scroll, and you can switch between three kinds. The yard is modelled in Blender. In Serbian.",
   "de": "Ein Zaunbauer in Kragujevac, Serbien. Beim Scrollen baut sich der Zaun auf, und man kann zwischen drei Arten wechseln. Das Grundstück ist in Blender modelliert. Auf Serbisch.",
   "sr": "Proizvođač ograda iz Kragujevca. Ograda se sklapa dok skroluješ, a možeš da biraš između tri vrste. Dvorište je modelovano u Blenderu."
+ },
+ "lana_t": {
+  "en": "Lana does not exist",
+  "de": "Lana gibt es nicht",
+  "sr": "Lana ne postoji"
+ },
+ "lana_goal": {
+  "en": "Lana is an AI persona. In forty seconds she runs, rides a train, trains and sits in a tavern, and it is always the same face. The aim was a character people recognise in any scene.",
+  "de": "Lana ist eine KI-Persona. In vierzig Sekunden läuft sie, fährt Zug, trainiert und sitzt im Wirtshaus, immer mit demselben Gesicht. Das Ziel war eine Figur, die man in jeder Szene wiedererkennt.",
+  "sr": "Lana je AI persona. Za četrdeset sekundi trči, vozi se vozom, trenira i sedi u kafani, uvek sa istim licem. Cilj je bio lik koji se prepoznaje u svakoj sceni."
+ },
+ "lana_how": {
+  "en": "The voice is generated too. In English, with German captions.",
+  "de": "Auch die Stimme ist generiert. Auf Englisch, mit deutschen Untertiteln.",
+  "sr": "I glas je generisan. Na engleskom je, sa nemačkim titlovima."
  }
 }
