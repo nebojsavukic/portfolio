@@ -8,8 +8,8 @@
 <meta property="og:image" content="{{site}}bear.jpg">
 {{alternates}}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&display=swap">
-<link rel="stylesheet" href="{{up}}style.css">
-</head><body>
+<link rel="stylesheet" href="{{css}}">
+</head><body data-play="{{play_video}}">
 <div class="bar"><a class="me" href="#top">Nebojša Vukić</a><nav class="lang" aria-label="{{language}}">{{switch}}</nav></div>
 <header id="top"><div><h1>{{h1}}</h1>
 <p>{{intro}}</p>
@@ -17,16 +17,16 @@
 <img src="{{up}}bear.jpg" alt="{{bear_alt}}"></header>
 <main>
 <section class="band" id="films"><h2>{{films_h}}</h2><p class="say">{{films_p}}</p>
-<article class="lead"><video controls playsinline preload="none" poster="{{up}}lana.jpg" src="{{up}}lana.mp4" aria-label="{{lana_t}}"></video><div><h3>{{lana_t}}</h3><p>{{lana_goal}}</p><p class="how">{{lana_how}}</p></div></article>
+<article class="lead"><div class="film"><video controls playsinline preload="none" poster="{{up}}lana.jpg" src="{{up}}lana.mp4" aria-label="{{lana_t}}"></video></div><div><h3>{{lana_t}}</h3><p>{{lana_goal}}</p><p class="how">{{lana_how}}</p></div></article>
 <div class="films">
-<article><video controls playsinline preload="none" poster="{{up}}rooster.jpg" src="{{up}}rooster.mp4" aria-label="{{rooster_t}}"></video><h3>{{rooster_t}}</h3><p>{{rooster_goal}}</p><p class="how">{{rooster_how}}</p></article>
-<article><video controls playsinline preload="none" poster="{{up}}bear.jpg" src="{{up}}bear.mp4" aria-label="{{bear_t}}"></video><h3>{{bear_t}}</h3><p>{{bear_goal}}</p><p class="how">{{bear_how}}</p><a href="https://youtube.com/shorts/o-lPmmbOonk">{{watch}}</a></article>
-<article><video controls playsinline preload="none" poster="{{up}}hushleaf.jpg" src="{{up}}hushleaf.mp4" aria-label="{{tea_t}}"></video><h3>{{tea_t}}</h3><p>{{tea_goal}}</p><p class="how">{{tea_how}}</p><a href="https://youtube.com/shorts/lAv27VYx7jA">{{watch}}</a></article>
-<article><video controls playsinline preload="none" poster="{{up}}star.jpg" src="{{up}}star.mp4" aria-label="{{star_t}}"></video><h3>{{star_t}}</h3><p>{{star_goal}}</p><p class="how">{{star_how}}</p><a href="https://youtube.com/shorts/XVtqQb4OelI">{{watch}}</a></article>
+<article><div class="film"><video controls playsinline preload="none" poster="{{up}}rooster.jpg" src="{{up}}rooster.mp4" aria-label="{{rooster_t}}"></video></div><h3>{{rooster_t}}</h3><p>{{rooster_goal}}</p><p class="how">{{rooster_how}}</p></article>
+<article><div class="film"><video controls playsinline preload="none" poster="{{up}}bear.jpg" src="{{up}}bear.mp4" aria-label="{{bear_t}}"></video></div><h3>{{bear_t}}</h3><p>{{bear_goal}}</p><p class="how">{{bear_how}}</p><a class="go line" href="https://youtube.com/shorts/o-lPmmbOonk">{{watch}}</a></article>
+<article><div class="film"><video controls playsinline preload="none" poster="{{up}}hushleaf.jpg" src="{{up}}hushleaf.mp4" aria-label="{{tea_t}}"></video></div><h3>{{tea_t}}</h3><p>{{tea_goal}}</p><p class="how">{{tea_how}}</p><a class="go line" href="https://youtube.com/shorts/lAv27VYx7jA">{{watch}}</a></article>
+<article><div class="film"><video controls playsinline preload="none" poster="{{up}}star.jpg" src="{{up}}star.mp4" aria-label="{{star_t}}"></video></div><h3>{{star_t}}</h3><p>{{star_goal}}</p><p class="how">{{star_how}}</p><a class="go line" href="https://youtube.com/shorts/XVtqQb4OelI">{{watch}}</a></article>
 </div></section>
 <section class="band alt" id="app"><h2>{{doc_t}}</h2><p class="say">{{doc_goal}}</p>
-<div class="app"><a href="documents/"><img src="{{up}}documents-{{shot}}.jpg" width="1200" height="580" alt="{{doc_alt}}"></a>
-<div><p>{{doc_how}}</p><nav><a href="documents/">{{doc_try}}</a></nav></div></div>
+<div class="app"><a class="pic" href="documents/"><img src="{{up}}documents-{{shot}}.jpg" width="1200" height="580" alt="{{doc_alt}}"></a>
+<div><p>{{doc_how}}</p><a class="go" href="documents/">{{doc_try}}</a></div></div>
 <div class="split"><div><h3>{{doc_self_h}}</h3><ul><li>{{doc_self1}}</li><li>{{doc_self2}}</li><li>{{doc_self3}}</li><li>{{doc_self4}}</li></ul></div>
 <div><h3>{{doc_person_h}}</h3><ul><li>{{doc_person1}}</li><li>{{doc_person2}}</li><li>{{doc_person3}}</li></ul></div></div></section>
 <section class="band" id="automation"><h2>{{auto_h}}</h2><p class="say">{{auto_p}}</p>
@@ -38,21 +38,35 @@
 </dl></section>
 <section class="band alt" id="sites"><h2>{{sites_h}}</h2><p class="say">{{sites_p}}</p>
 <div class="sites">
-<article><img src="{{up}}ograda.jpg" alt="{{fence_alt}}"><h3><a href="https://nebojsavukic.github.io/sztr-filipovic/">{{fence_t}}</a></h3><p>{{fence_goal}}</p></article>
-<article><img src="{{up}}galaterija.jpg" alt="{{gel_alt}}"><h3><a href="https://nebojsavukic.github.io/galaterija/">{{gel_t}}</a></h3><p>{{gel_goal}}</p></article>
-<article><img src="{{up}}deutsch-b1-b2.jpg" alt="{{deu_alt}}"><h3><a href="https://nebojsavukic.github.io/deutsch-b1-b2/">{{deu_t}}</a></h3><p>{{deu_goal}}</p></article>
+<article class="card"><span class="pic"><img src="{{up}}ograda.jpg" alt="{{fence_alt}}"></span><h3>{{fence_t}}</h3><p>{{fence_goal}}</p><a class="go" href="https://nebojsavukic.github.io/sztr-filipovic/" aria-label="{{open_site}}: {{fence_t}}">{{open_site}}</a></article>
+<article class="card"><span class="pic"><img src="{{up}}galaterija.jpg" alt="{{gel_alt}}"></span><h3>{{gel_t}}</h3><p>{{gel_goal}}</p><a class="go" href="https://nebojsavukic.github.io/galaterija/" aria-label="{{open_site}}: {{gel_t}}">{{open_site}}</a></article>
+<article class="card"><span class="pic"><img src="{{up}}deutsch-b1-b2.jpg" alt="{{deu_alt}}"></span><h3>{{deu_t}}</h3><p>{{deu_goal}}</p><a class="go" href="https://nebojsavukic.github.io/deutsch-b1-b2/" aria-label="{{open_site}}: {{deu_t}}">{{open_site}}</a></article>
 </div></section>
 <section class="band" id="games"><h2>{{games_h}}</h2><p class="say">{{games_p}}</p>
 <div class="games">
-<article><a class="shots" href="https://claude.ai/artifact/HQX81QDDZhsMGdWvXwKAGn" aria-label="{{play}} {{mom_t}}"><img src="{{up}}momcilo-meni.jpg" alt="{{mom_alt1}}"><img src="{{up}}momcilo-igra.jpg" alt="{{mom_alt2}}"></a><h3>{{mom_t}}</h3><p>{{mom_goal}}</p><p class="how">{{mom_how}}</p></article>
-<article><a class="shots" href="https://claude.ai/artifact/Jbhzs2h67yiXMT3P7p6JjJ" aria-label="{{play}} {{arena_t}}"><img src="{{up}}arena-meni.jpg" alt="{{arena_alt1}}"><img src="{{up}}arena-igra.jpg" alt="{{arena_alt2}}"></a><h3>{{arena_t}}</h3><p>{{arena_goal}}</p><p class="how">{{arena_how}}</p></article>
+<article class="card"><div class="shots"><span class="pic"><img src="{{up}}momcilo-meni.jpg" alt="{{mom_alt1}}"></span><span class="pic"><img src="{{up}}momcilo-igra.jpg" alt="{{mom_alt2}}"></span></div><h3>{{mom_t}}</h3><p>{{mom_goal}}</p><p class="how">{{mom_how}}</p><a class="go" href="https://claude.ai/artifact/HQX81QDDZhsMGdWvXwKAGn" aria-label="{{play_game}}: {{mom_t}}">{{play_game}}</a></article>
+<article class="card"><div class="shots"><span class="pic"><img src="{{up}}arena-meni.jpg" alt="{{arena_alt1}}"></span><span class="pic"><img src="{{up}}arena-igra.jpg" alt="{{arena_alt2}}"></span></div><h3>{{arena_t}}</h3><p>{{arena_goal}}</p><p class="how">{{arena_how}}</p><a class="go" href="https://claude.ai/artifact/Jbhzs2h67yiXMT3P7p6JjJ" aria-label="{{play_game}}: {{arena_t}}">{{play_game}}</a></article>
 </div></section>
-<section class="band alt"><h2>{{work_h}}</h2><p class="say">{{work_p}}</p><p class="say"><a href="https://www.youtube.com/@NebojsaVukic-AIVideo">{{channel}}</a></p></section>
+<section class="band alt"><h2>{{work_h}}</h2><p class="say">{{work_p}}</p><p class="say"><a class="go" href="https://www.youtube.com/@NebojsaVukic-AIVideo">{{channel}}</a></p></section>
 </main><script>
 // Switching language keeps the reader in the same section.
 document.querySelectorAll(".lang a").forEach(a => a.addEventListener("click", () => {
   const seen = [...document.querySelectorAll("section[id]")].filter(s => s.getBoundingClientRect().top < innerHeight / 2).pop();
   a.hash = seen ? seen.id : "";
 }));
+// One large play button per film; the browser's own controls take over once it runs.
+document.querySelectorAll(".film").forEach(film => {
+  const video = film.firstElementChild, button = document.createElement("button");
+  video.controls = false;
+  button.className = "play";
+  button.setAttribute("aria-label", document.body.dataset.play + ": " + video.getAttribute("aria-label"));
+  button.onclick = () => { video.play(); video.focus(); };
+  video.addEventListener("play", () => {
+    button.remove();
+    video.controls = true;
+    document.querySelectorAll("video").forEach(other => other !== video && other.pause());
+  });
+  film.append(button);
+});
 </script>
 </body></html>

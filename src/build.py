@@ -1,4 +1,5 @@
 """Builds the English, German and Serbian pages: python3 src/build.py"""
+import hashlib
 import html
 import json
 import re
@@ -7,6 +8,8 @@ from pathlib import Path
 SRC = Path(__file__).parent
 ROOT = SRC.parent
 SITE = "https://nebojsavukic.github.io/portfolio/"
+# Changes with the stylesheet, so nobody sees a new page with an old style.
+CSS = hashlib.sha256((ROOT / "style.css").read_bytes()).hexdigest()[:8]
 LANGS = {"en": "", "de": "de/", "sr": "sr/"}
 NAMES = {"en": "English", "de": "Deutsch", "sr": "Srpski"}
 
@@ -38,6 +41,7 @@ for template, page in (("home.html", ""), ("documents.html", "documents/")):
             "home": f"{up}{folder}" or "./",
             "url": f"{SITE}{folder}{page}",
             "site": SITE,
+            "css": f"{up}style.css?v={CSS}",
             "switch": switch(lang, up, page),
             "alternates": alternates(page),
             "demo": json.dumps(texts["demo"][lang], ensure_ascii=False) if "demo" in texts else "",
