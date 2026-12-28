@@ -1,60 +1,42 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nebojša Vukić, portfolio</title>
-<meta name="claude:search" content="A portfolio page of short vertical AI videos, websites and browser games by Nebojša Vukić. Visitors watch three concept films with sound and open three website projects and two browser games. Dusty pink and dark brown, led by a large bear portrait. Showreel, creator portfolio.">
-<meta name="description" content="Short AI videos, websites and browser games by Nebojša Vukić. All work shown is self-initiated.">
+<meta name="description" content="Short AI videos, apps, websites and browser games by Nebojša Vukić.">
 <meta property="og:title" content="Nebojša Vukić, portfolio">
-<meta property="og:description" content="Short AI videos, websites and browser games.">
+<meta property="og:description" content="Short AI videos, apps, websites and browser games by Nebojša Vukić.">
+<meta property="og:url" content="https://nebojsavukic.github.io/konsultacije/">
 <meta property="og:image" content="https://nebojsavukic.github.io/konsultacije/bear.jpg">
+<link rel="alternate" hreflang="en" href="https://nebojsavukic.github.io/konsultacije/">
+<link rel="alternate" hreflang="de" href="https://nebojsavukic.github.io/konsultacije/de/">
+<link rel="alternate" hreflang="sr" href="https://nebojsavukic.github.io/konsultacije/sr/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&display=swap">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1210);--ink:light-dark(#2a1712,#fbeeec);--pink:light-dark(#e3b1b3,#5a2f34);--accent:light-dark(#8c2434,#ffb3b5)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p{margin:0}h1,h2{line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:clamp(38px,5.6vw,68px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:24px;line-height:1.15}
-a{color:var(--accent);text-underline-offset:3px}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.band{padding:clamp(40px,6vw,84px) max(16px,calc((100vw - 1200px)/2),4vw)}
-header{background:var(--pink);display:grid;grid-template-columns:1.1fr 1fr;gap:4vw;padding:0 0 0 max(16px,calc((100vw - 1200px)/2),4vw);min-height:min(88vh,760px)}
-header>div{align-self:center;display:grid;gap:22px;padding-block:40px}
-header img{width:100%;height:100%;max-height:min(88vh,760px);object-fit:cover;object-position:50% 32%;display:block}
-nav{display:flex;flex-wrap:wrap;gap:12px}
-nav a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700}
-nav a:first-child{background:var(--ink);color:var(--bg)}
-.films,.sites{display:grid;gap:clamp(20px,3vw,40px);margin-top:36px}
-.films{grid-template-columns:repeat(3,minmax(0,1fr))}.sites{grid-template-columns:repeat(3,minmax(0,1fr))}
-article{display:grid;gap:12px;align-content:start}
-video{width:100%;aspect-ratio:9/16;background:#000;display:block}
-.sites img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block}
-.say{max-width:60ch;margin-top:14px}.note{font-size:15px}
-.alt{background:var(--pink)}
-@media(max-width:760px){header{grid-template-columns:1fr;padding:0}header>div{padding:32px 16px 28px}header img{order:-1;height:52vh}.films{grid-template-columns:1fr;max-width:420px}.sites{grid-template-columns:1fr}}
-.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
-.shots{display:grid;gap:8px}.shots img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
-@media(max-width:760px){.games{grid-template-columns:1fr}}
-</style></head><body>
-<header><div><h1>I sent a bear to a beauty salon.</h1>
-<p>I'm Nebojša Vukić. I make short AI videos, from the idea and script to the edit, sound and captions, and I build websites and browser games.</p>
-<nav><a href="#films">Watch the videos</a><a href="#sites">See the websites</a><a href="#games">Play the games</a></nav></div>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div><div class="lang" role="group" aria-label="Language"><a href="" hreflang="en" lang="en" aria-current="page">English</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="sr/" hreflang="sr" lang="sr">Srpski</a></div><h1>I sent a bear to a beauty salon.</h1>
+<p>I&#x27;m Nebojša Vukić. I make short AI videos, from the idea and script to the edit, sound and captions, and I build apps, websites and browser games.</p>
+<nav><a href="#films">Watch the videos</a><a href="#apps">Apps and websites</a><a href="#games">Play the games</a></nav></div>
 <img src="bear.jpg" alt="Close-up of a surprised brown bear in a pink beauty salon"></header>
 <main>
-<section class="band" id="films"><h2>Three short films</h2><p class="say">Each one is my own concept, made without a client. The brand in the tea ad is invented. Turn the sound on.</p>
+<section class="band" id="films"><h2>Four short films</h2><p class="say">Each one is my own concept, made with AI and without a client. The bakery and the tea brand are invented. Turn the sound on.</p>
 <div class="films">
-<article><video controls playsinline preload="none" poster="bear.jpg" src="bear.mp4"></video><h3>A Bear Visits a Beauty Salon</h3><p>Fifteen seconds of deadpan comedy for a sugaring treatment. The aim was a first frame nobody scrolls past, with a realistic animal and person sharing one room.</p><a href="https://youtube.com/shorts/o-lPmmbOonk">Watch on YouTube</a></article>
-<article><video controls playsinline preload="none" poster="hushleaf.jpg" src="hushleaf.mp4"></video><h3>Hushleaf, a tea ad</h3><p>Fifteen seconds for an invented tea brand. Breakfast hangs in mid-air until she stops for a minute. The aim was a product shot with a readable name on the tin.</p><a href="https://youtube.com/shorts/lAv27VYx7jA">Watch on YouTube</a></article>
-<article><video controls playsinline preload="none" poster="star.jpg" src="star.mp4"></video><h3>The Star Thief</h3><p>A twenty-second animated story. Someone is stealing the stars, and an old night watchman follows the trail. The aim was to keep two characters the same from shot to shot.</p><a href="https://youtube.com/shorts/XVtqQb4OelI">Watch on YouTube</a></article>
+<article><video controls playsinline preload="none" poster="rooster.jpg" src="rooster.mp4" aria-label="The Rooster Is Late"></video><h3>The Rooster Is Late</h3><p>An ad for an invented bakery that is up before the rooster. The aim was one joke anyone gets in fifteen seconds.</p><p class="how">Four still images fixed the rooster, the baker and the shop before anything moved. German captions.</p></article>
+<article><video controls playsinline preload="none" poster="bear.jpg" src="bear.mp4" aria-label="A Bear Visits a Beauty Salon"></video><h3>A Bear Visits a Beauty Salon</h3><p>Deadpan comedy for a sugaring treatment. The aim was a first frame nobody scrolls past.</p><p class="how">The hard part was a realistic animal and a person sharing one room.</p><a href="https://youtube.com/shorts/o-lPmmbOonk">Watch on YouTube</a></article>
+<article><video controls playsinline preload="none" poster="hushleaf.jpg" src="hushleaf.mp4" aria-label="Hushleaf, a tea ad"></video><h3>Hushleaf, a tea ad</h3><p>Breakfast hangs in mid-air until she stops for a minute. The aim was a real product ad for a brand that does not exist.</p><p class="how">The name on the tin had to stay readable while the camera moves.</p><a href="https://youtube.com/shorts/lAv27VYx7jA">Watch on YouTube</a></article>
+<article><video controls playsinline preload="none" poster="star.jpg" src="star.mp4" aria-label="The Star Thief"></video><h3>The Star Thief</h3><p>Someone is stealing the stars, and an old night watchman follows the trail. A twenty-second animated story.</p><p class="how">The aim was to keep two characters the same from shot to shot.</p><a href="https://youtube.com/shorts/XVtqQb4OelI">Watch on YouTube</a></article>
 </div></section>
-<section class="band alt" id="sites"><h2>Websites</h2><p class="say">These are my own samples too, not commissioned work.</p>
+<section class="band alt" id="apps"><h2>Apps and websites</h2>
+<div class="app"><a href="documents/"><img src="documents-en.jpg" width="1200" height="580" alt="List of four invented applicants with a coloured status, next to one open file"></a>
+<div><h3><a href="documents/">Which documents are still missing?</a></h3><p>An app for offices that collect documents from many applicants. AI sorts the files and points out what looks wrong. A person decides.</p><p class="how">Try it with four invented applicants.</p></div></div>
+<p class="say" style="margin-top:56px">The websites are my own samples, not commissioned work. I made them with Claude.</p>
 <div class="sites">
-<article><img src="galaterija.jpg" alt="Home page of the Gelateria Déjà Vu website"><h3><a href="https://nebojsavukic.github.io/galaterija/">Gelateria Déjà Vu</a></h3><p>An ice cream shop in Feldbach, Austria. In German, English and Croatian.</p></article>
-<article><img src="vilarajicic.jpg" alt="Home page of the Villa Rajčić website"><h3><a href="https://nebojsavukic.github.io/vilarajicic/">Villa Rajčić</a></h3><p>A demo for a wedding and event venue in Kragujevac, Serbia.</p></article>
+<article><img src="galaterija.jpg" alt="Home page of the Gelateria Déjà Vu website"><h3><a href="https://nebojsavukic.github.io/galaterija/">Gelateria Déjà Vu</a></h3><p>An ice cream shop in Feldbach, Austria. The aim was a site that guests can read in German, English or Croatian.</p></article>
+<article><img src="vilarajicic.jpg" alt="Home page of the Villa Rajčić website"><h3><a href="https://nebojsavukic.github.io/vilarajicic/">Villa Rajčić</a></h3><p>A demo for a wedding and event venue in Kragujevac, Serbia. The aim was to show the place before the first visit.</p></article>
 <article><img src="deutsch-b1-b2.jpg" alt="Home screen of the Deutsch B1–B2 app"><h3><a href="https://nebojsavukic.github.io/deutsch-b1-b2/">Deutsch B1–B2</a></h3><p>A web app for learning German, with reading, word order and grammar exercises.</p></article>
 </div></section>
 <section class="band" id="games"><h2>Games</h2><p class="say">Both run in the browser, on a phone or a computer. The games are in Serbian.</p>
 <div class="games">
-<article><a class="shots" href="https://claude.ai/artifact/HQX81QDDZhsMGdWvXwKAGn" aria-label="Play Uhvati Momčila"><img src="momcilo-meni.jpg" alt="Title screen with Svetlana and Momčilo in the shop"><img src="momcilo-igra.jpg" alt="Gameplay: Svetlana looks for tasks between the shelves"></a><h3>Uhvati Momčila (Catch Momčilo)</h3><p>A 3D chase through a shop. Svetlana, the boss, finds tasks to hand out and chases her worker Momčilo, who runs, hides and pretends to be busy. Play either one.</p></article>
-<article><a class="shots" href="https://claude.ai/artifact/Jbhzs2h67yiXMT3P7p6JjJ" aria-label="Play Arena Bum"><img src="arena-meni.jpg" alt="Title screen with the three heroes"><img src="arena-igra.jpg" alt="Gameplay: the robot hero fights the level five boss"></a><h3>Arena Bum</h3><p>A colourful arena brawler with three heroes, waves of enemies, bosses and a storm that keeps closing in.</p></article>
+<article><a class="shots" href="https://claude.ai/artifact/HQX81QDDZhsMGdWvXwKAGn" aria-label="Play Uhvati Momčila (Catch Momčilo)"><img src="momcilo-meni.jpg" alt="Title screen with Svetlana and Momčilo in the shop"><img src="momcilo-igra.jpg" alt="Gameplay: Svetlana looks for tasks between the shelves"></a><h3>Uhvati Momčila (Catch Momčilo)</h3><p>A chase through a shop. Svetlana, the boss, looks for tasks to hand out and hunts down her worker Momčilo, who hides and pretends to be busy. Play either one.</p><p class="how">Built in 3D with three.js and Claude.</p></article>
+<article><a class="shots" href="https://claude.ai/artifact/Jbhzs2h67yiXMT3P7p6JjJ" aria-label="Play Arena Bum"><img src="arena-meni.jpg" alt="Title screen with the three heroes"><img src="arena-igra.jpg" alt="Gameplay: the robot hero fights the level five boss"></a><h3>Arena Bum</h3><p>A colourful brawler with three heroes, waves of enemies, bosses and a storm that keeps closing in.</p><p class="how">Drawn in the browser as you play. Made with Claude.</p></article>
 </div></section>
 <section class="band alt"><h2>How I work</h2><p class="say">For a video, I write the script, make still images first, and animate them only once the images are right. Then I edit, add sound and set the captions. My tools are Higgsfield, Seedance and Claude.</p><p class="say"><a href="https://www.youtube.com/@NebojsaVukic-AIVideo">More on my YouTube channel</a></p></section>
 </main></body></html>

@@ -1,0 +1,282 @@
+{
+ "shot": {
+  "en": "en",
+  "de": "de",
+  "sr": "sr"
+ },
+ "title": {
+  "en": "Nebojša Vukić, portfolio",
+  "de": "Nebojša Vukić, Portfolio",
+  "sr": "Nebojša Vukić, portfolio"
+ },
+ "description": {
+  "en": "Short AI videos, apps, websites and browser games by Nebojša Vukić.",
+  "de": "Kurze KI-Videos, Apps, Websites und Browserspiele von Nebojša Vukić.",
+  "sr": "Kratki AI video-snimci, aplikacije, sajtovi i igrice. Autor: Nebojša Vukić."
+ },
+ "language": {
+  "en": "Language",
+  "de": "Sprache",
+  "sr": "Jezik"
+ },
+ "h1": {
+  "en": "I sent a bear to a beauty salon.",
+  "de": "Ich habe einen Bären ins Kosmetikstudio geschickt.",
+  "sr": "Poslao sam medveda u kozmetički salon."
+ },
+ "intro": {
+  "en": "I'm Nebojša Vukić. I make short AI videos, from the idea and script to the edit, sound and captions, and I build apps, websites and browser games.",
+  "de": "Ich bin Nebojša Vukić. Ich mache kurze KI-Videos, von der Idee und dem Drehbuch bis zu Schnitt, Ton und Untertiteln. Außerdem baue ich Apps, Websites und Browserspiele.",
+  "sr": "Ja sam Nebojša Vukić. Pravim kratke AI video-snimke, od ideje i scenarija do montaže, zvuka i titlova. Pravim i aplikacije, sajtove i igrice za pregledač."
+ },
+ "nav_films": {
+  "en": "Watch the videos",
+  "de": "Videos ansehen",
+  "sr": "Pogledaj video-snimke"
+ },
+ "nav_apps": {
+  "en": "Apps and websites",
+  "de": "Apps und Websites",
+  "sr": "Aplikacije i sajtovi"
+ },
+ "nav_games": {
+  "en": "Play the games",
+  "de": "Spiele spielen",
+  "sr": "Igraj igrice"
+ },
+ "bear_alt": {
+  "en": "Close-up of a surprised brown bear in a pink beauty salon",
+  "de": "Nahaufnahme eines überraschten Braunbären in einem rosa Kosmetikstudio",
+  "sr": "Krupni kadar iznenađenog mrkog medveda u roze salonu"
+ },
+ "films_h": {
+  "en": "Four short films",
+  "de": "Vier kurze Filme",
+  "sr": "Četiri kratka filma"
+ },
+ "films_p": {
+  "en": "Each one is my own concept, made with AI and without a client. The bakery and the tea brand are invented. Turn the sound on.",
+  "de": "Alle vier sind eigene Konzepte, mit KI und ohne Auftrag gemacht. Die Bäckerei und die Teemarke sind erfunden. Am besten mit Ton ansehen.",
+  "sr": "Sva četiri su moje ideje, napravljena uz pomoć AI-ja i bez naručioca. Pekara i marka čaja su izmišljene. Uključi zvuk."
+ },
+ "watch": {
+  "en": "Watch on YouTube",
+  "de": "Auf YouTube ansehen",
+  "sr": "Pogledaj na YouTube-u"
+ },
+ "rooster_t": {
+  "en": "The Rooster Is Late",
+  "de": "Der Hahn kommt zu spät",
+  "sr": "Petao koji kasni"
+ },
+ "rooster_goal": {
+  "en": "An ad for an invented bakery that is up before the rooster. The aim was one joke anyone gets in fifteen seconds.",
+  "de": "Werbung für eine erfundene Bäckerei, die vor dem Hahn wach ist. Das Ziel war ein Witz, den in fünfzehn Sekunden jeder versteht.",
+  "sr": "Reklama za izmišljenu pekaru koja ustaje pre petla. Cilj je bila jedna šala koju svako razume za petnaest sekundi."
+ },
+ "rooster_how": {
+  "en": "Four still images fixed the rooster, the baker and the shop before anything moved. German captions.",
+  "de": "Vier Standbilder legten Hahn, Bäcker und Laden fest, bevor sich etwas bewegte. Mit deutschen Texten.",
+  "sr": "Četiri slike su prvo odredile petla, pekara i radnju, pa je tek onda krenula animacija. Tekst je na nemačkom."
+ },
+ "bear_t": {
+  "en": "A Bear Visits a Beauty Salon",
+  "de": "Ein Bär im Kosmetikstudio",
+  "sr": "Medved u kozmetičkom salonu"
+ },
+ "bear_goal": {
+  "en": "Deadpan comedy for a sugaring treatment. The aim was a first frame nobody scrolls past.",
+  "de": "Trockener Humor für eine Sugaring-Behandlung. Das Ziel war ein erstes Bild, an dem niemand vorbeiscrollt.",
+  "sr": "Ozbiljna komedija o depilaciji šećernom pastom. Cilj je bio prvi kadar koji niko ne preskače."
+ },
+ "bear_how": {
+  "en": "The hard part was a realistic animal and a person sharing one room.",
+  "de": "Die Schwierigkeit: ein realistisches Tier und ein Mensch im selben Raum.",
+  "sr": "Najteže je bilo da stvarna životinja i čovek uverljivo budu u istoj prostoriji."
+ },
+ "tea_t": {
+  "en": "Hushleaf, a tea ad",
+  "de": "Hushleaf, eine Teewerbung",
+  "sr": "Hushleaf, reklama za čaj"
+ },
+ "tea_goal": {
+  "en": "Breakfast hangs in mid-air until she stops for a minute. The aim was a real product ad for a brand that does not exist.",
+  "de": "Das Frühstück schwebt in der Luft, bis sie eine Minute innehält. Das Ziel war echte Produktwerbung für eine Marke, die es nicht gibt.",
+  "sr": "Doručak lebdi u vazduhu dok ona ne zastane na minut. Cilj je bila prava reklama za marku koja ne postoji."
+ },
+ "tea_how": {
+  "en": "The name on the tin had to stay readable while the camera moves.",
+  "de": "Der Name auf der Dose musste lesbar bleiben, während sich die Kamera bewegt.",
+  "sr": "Ime na kutiji je moralo da ostane čitljivo dok se kamera kreće."
+ },
+ "star_t": {
+  "en": "The Star Thief",
+  "de": "Der Sternendieb",
+  "sr": "Kradljivac zvezda"
+ },
+ "star_goal": {
+  "en": "Someone is stealing the stars, and an old night watchman follows the trail. A twenty-second animated story.",
+  "de": "Jemand stiehlt die Sterne, und ein alter Nachtwächter folgt der Spur. Eine animierte Geschichte in zwanzig Sekunden.",
+  "sr": "Neko krade zvezde, a stari noćni čuvar prati trag. Animirana priča od dvadeset sekundi."
+ },
+ "star_how": {
+  "en": "The aim was to keep two characters the same from shot to shot.",
+  "de": "Das Ziel war, zwei Figuren von Einstellung zu Einstellung gleich zu halten.",
+  "sr": "Cilj je bio da dva lika ostanu ista iz kadra u kadar."
+ },
+ "apps_h": {
+  "en": "Apps and websites",
+  "de": "Apps und Websites",
+  "sr": "Aplikacije i sajtovi"
+ },
+ "doc_t": {
+  "en": "Which documents are still missing?",
+  "de": "Welche Unterlagen fehlen noch?",
+  "sr": "Koja dokumenta još fale?"
+ },
+ "doc_goal": {
+  "en": "An app for offices that collect documents from many applicants. AI sorts the files and points out what looks wrong. A person decides.",
+  "de": "Eine App für Büros, die Unterlagen von vielen Bewerbern sammeln. Die KI ordnet die Dateien und zeigt, was nicht stimmt. Ein Mensch entscheidet.",
+  "sr": "Aplikacija za kancelarije koje skupljaju dokumenta od mnogo kandidata. AI razvrstava fajlove i pokazuje šta ne štima. Odlučuje čovek."
+ },
+ "doc_how": {
+  "en": "Try it with four invented applicants.",
+  "de": "Zum Ausprobieren mit vier erfundenen Personen.",
+  "sr": "Isprobaj je sa četiri izmišljena kandidata."
+ },
+ "doc_alt": {
+  "en": "List of four invented applicants with a coloured status, next to one open file",
+  "de": "Liste mit vier erfundenen Personen und farbigem Status, daneben eine offene Akte",
+  "sr": "Spisak četiri izmišljena kandidata sa statusom u boji i jedan otvoren dosije"
+ },
+ "sites_p": {
+  "en": "The websites are my own samples, not commissioned work. I made them with Claude.",
+  "de": "Die Websites sind eigene Beispiele, keine Auftragsarbeiten. Gemacht habe ich sie mit Claude.",
+  "sr": "Sajtovi su moji primeri, nisu rađeni po narudžbini. Pravio sam ih uz Claude."
+ },
+ "gel_t": {
+  "en": "Gelateria Déjà Vu",
+  "de": "Gelateria Déjà Vu",
+  "sr": "Gelateria Déjà Vu"
+ },
+ "gel_alt": {
+  "en": "Home page of the Gelateria Déjà Vu website",
+  "de": "Startseite der Website Gelateria Déjà Vu",
+  "sr": "Početna strana sajta Gelateria Déjà Vu"
+ },
+ "gel_goal": {
+  "en": "An ice cream shop in Feldbach, Austria. The aim was a site that guests can read in German, English or Croatian.",
+  "de": "Ein Eissalon in Feldbach. Das Ziel war eine Seite, die Gäste auf Deutsch, Englisch oder Kroatisch lesen können.",
+  "sr": "Poslastičarnica sladoleda u Feldbahu, u Austriji. Cilj je bio sajt koji gosti čitaju na nemačkom, engleskom ili hrvatskom."
+ },
+ "villa_t": {
+  "en": "Villa Rajčić",
+  "de": "Villa Rajčić",
+  "sr": "Vila Rajčić"
+ },
+ "villa_alt": {
+  "en": "Home page of the Villa Rajčić website",
+  "de": "Startseite der Website Villa Rajčić",
+  "sr": "Početna strana sajta Vile Rajčić"
+ },
+ "villa_goal": {
+  "en": "A demo for a wedding and event venue in Kragujevac, Serbia. The aim was to show the place before the first visit.",
+  "de": "Eine Demo für eine Hochzeits- und Eventlocation in Kragujevac, Serbien. Das Ziel war, den Ort schon vor dem ersten Besuch zu zeigen.",
+  "sr": "Demo za salu za svadbe i proslave u Kragujevcu. Cilj je bio da se mesto vidi pre prvog dolaska."
+ },
+ "deu_t": {
+  "en": "Deutsch B1–B2",
+  "de": "Deutsch B1–B2",
+  "sr": "Deutsch B1–B2"
+ },
+ "deu_alt": {
+  "en": "Home screen of the Deutsch B1–B2 app",
+  "de": "Startbildschirm der App Deutsch B1–B2",
+  "sr": "Početni ekran aplikacije Deutsch B1–B2"
+ },
+ "deu_goal": {
+  "en": "A web app for learning German, with reading, word order and grammar exercises.",
+  "de": "Eine Web-App zum Deutschlernen, mit Übungen zu Lesen, Satzbau und Grammatik.",
+  "sr": "Veb-aplikacija za učenje nemačkog, sa vežbama čitanja, reda reči i gramatike."
+ },
+ "games_h": {
+  "en": "Games",
+  "de": "Spiele",
+  "sr": "Igrice"
+ },
+ "games_p": {
+  "en": "Both run in the browser, on a phone or a computer. The games are in Serbian.",
+  "de": "Beide laufen im Browser, am Handy oder am Computer. Die Spiele sind auf Serbisch.",
+  "sr": "Obe rade u pregledaču, na telefonu ili računaru."
+ },
+ "play": {
+  "en": "Play",
+  "de": "Spielen:",
+  "sr": "Igraj:"
+ },
+ "mom_t": {
+  "en": "Uhvati Momčila (Catch Momčilo)",
+  "de": "Uhvati Momčila (Fang Momčilo)",
+  "sr": "Uhvati Momčila"
+ },
+ "mom_alt1": {
+  "en": "Title screen with Svetlana and Momčilo in the shop",
+  "de": "Startbild mit Svetlana und Momčilo im Geschäft",
+  "sr": "Početni ekran sa Svetlanom i Momčilom u prodavnici"
+ },
+ "mom_alt2": {
+  "en": "Gameplay: Svetlana looks for tasks between the shelves",
+  "de": "Im Spiel: Svetlana sucht zwischen den Regalen nach Aufgaben",
+  "sr": "Igra: Svetlana traži zadatke između rafova"
+ },
+ "mom_goal": {
+  "en": "A chase through a shop. Svetlana, the boss, looks for tasks to hand out and hunts down her worker Momčilo, who hides and pretends to be busy. Play either one.",
+  "de": "Eine Jagd durch ein Geschäft. Chefin Svetlana sucht Aufgaben und jagt ihren Mitarbeiter Momčilo, der sich versteckt und beschäftigt tut. Beide sind spielbar.",
+  "sr": "Jurnjava kroz prodavnicu. Šefica Svetlana traži zadatke i juri radnika Momčila, koji se krije i pravi da radi. Možeš da igraš i jedno i drugo."
+ },
+ "mom_how": {
+  "en": "Built in 3D with three.js and Claude.",
+  "de": "In 3D mit three.js und Claude gebaut.",
+  "sr": "Napravljeno u 3D-u, uz three.js i Claude."
+ },
+ "arena_t": {
+  "en": "Arena Bum",
+  "de": "Arena Bum",
+  "sr": "Arena Bum"
+ },
+ "arena_alt1": {
+  "en": "Title screen with the three heroes",
+  "de": "Startbild mit den drei Helden",
+  "sr": "Početni ekran sa tri heroja"
+ },
+ "arena_alt2": {
+  "en": "Gameplay: the robot hero fights the level five boss",
+  "de": "Im Spiel: der Roboter kämpft gegen den Endgegner von Level fünf",
+  "sr": "Igra: robot se bori sa bosom petog nivoa"
+ },
+ "arena_goal": {
+  "en": "A colourful brawler with three heroes, waves of enemies, bosses and a storm that keeps closing in.",
+  "de": "Ein bunter Arena-Kampf mit drei Helden, Gegnerwellen, Endgegnern und einem Sturm, der immer näher kommt.",
+  "sr": "Šarena borba u areni sa tri heroja, talasima neprijatelja, bosovima i olujom koja se stalno sužava."
+ },
+ "arena_how": {
+  "en": "Drawn in the browser as you play. Made with Claude.",
+  "de": "Wird beim Spielen direkt im Browser gezeichnet. Gemacht mit Claude.",
+  "sr": "Sve se crta u pregledaču dok igraš. Napravljeno uz Claude."
+ },
+ "work_h": {
+  "en": "How I work",
+  "de": "Wie ich arbeite",
+  "sr": "Kako radim"
+ },
+ "work_p": {
+  "en": "For a video, I write the script, make still images first, and animate them only once the images are right. Then I edit, add sound and set the captions. My tools are Higgsfield, Seedance and Claude.",
+  "de": "Für ein Video schreibe ich das Drehbuch und mache zuerst Standbilder. Erst wenn die Bilder stimmen, werden sie animiert. Danach kommen Schnitt, Ton und Untertitel. Meine Werkzeuge sind Higgsfield, Seedance und Claude.",
+  "sr": "Za video prvo napišem scenario i napravim slike. Tek kad su slike dobre, animiram ih. Posle toga dolaze montaža, zvuk i titlovi. Alati su mi Higgsfield, Seedance i Claude."
+ },
+ "channel": {
+  "en": "More on my YouTube channel",
+  "de": "Mehr auf meinem YouTube-Kanal",
+  "sr": "Još na mom YouTube kanalu"
+ }
+}

@@ -1,0 +1,539 @@
+{
+ "title": {
+  "en": "Which documents are still missing? An app by Nebojša Vukić",
+  "de": "Welche Unterlagen fehlen noch? Eine App von Nebojša Vukić",
+  "sr": "Koja dokumenta još fale? Aplikacija, autor Nebojša Vukić"
+ },
+ "description": {
+  "en": "A web app that shows an office every applicant file at a glance. AI sorts, a person decides.",
+  "de": "Eine Web-App, in der ein Büro alle Bewerberakten auf einen Blick sieht. Die KI ordnet, ein Mensch entscheidet.",
+  "sr": "Veb-aplikacija u kojoj kancelarija vidi dokumenta svih kandidata. AI razvrstava, odlučuje čovek."
+ },
+ "language": {
+  "en": "Language",
+  "de": "Sprache",
+  "sr": "Jezik"
+ },
+ "back": {
+  "en": "Nebojša Vukić, portfolio",
+  "de": "Nebojša Vukić, Portfolio",
+  "sr": "Nebojša Vukić, portfolio"
+ },
+ "h1": {
+  "en": "Which documents are still missing?",
+  "de": "Welche Unterlagen fehlen noch?",
+  "sr": "Koja dokumenta još fale?"
+ },
+ "intro": {
+  "en": "A web app in which an office sees every applicant file at a glance. AI sorts the files and points out what looks wrong. A person decides.",
+  "de": "Eine Web-App, in der ein Büro alle Bewerberakten auf einen Blick sieht. Die KI ordnet die Dateien und zeigt, was nicht stimmt. Ein Mensch entscheidet.",
+  "sr": "Veb-aplikacija u kojoj kancelarija na jednom mestu vidi dokumenta svih kandidata. AI razvrstava fajlove i pokazuje šta ne štima. Odlučuje čovek."
+ },
+ "try_h": {
+  "en": "Try it",
+  "de": "Zum Ausprobieren",
+  "sr": "Isprobaj"
+ },
+ "try_p": {
+  "en": "This is a small replica for the portfolio. All people and documents are invented, and the AI notes are written in advance. Nothing is uploaded or saved. Make a decision and watch the status change.",
+  "de": "Das ist ein kleiner Nachbau für das Portfolio. Alle Personen und Dokumente sind erfunden, die Hinweise der KI sind vorab geschrieben. Es wird nichts hochgeladen oder gespeichert. Entscheide selbst und sieh, wie sich der Status ändert.",
+  "sr": "Ovo je mala kopija za portfolio. Svi ljudi i dokumenta su izmišljeni, a napomene AI-ja su unapred napisane. Ništa se ne šalje i ne čuva. Odluči i gledaj kako se status menja."
+ },
+ "people_l": {
+  "en": "Applicants",
+  "de": "Bewerberinnen und Bewerber",
+  "sr": "Kandidati"
+ },
+ "log_l": {
+  "en": "History",
+  "de": "Verlauf",
+  "sr": "Istorija"
+ },
+ "reset": {
+  "en": "Reset the demo",
+  "de": "Demo zurücksetzen",
+  "sr": "Vrati na početak"
+ },
+ "problem_h": {
+  "en": "The problem",
+  "de": "Das Problem",
+  "sr": "Problem"
+ },
+ "problem_p": {
+  "en": "An office that helps people apply for work abroad collects many documents per person, often as an original and a translation. They arrive one by one, with unclear file names, or as a single scan. Someone has to open them, name them, check them and ask for what is missing.",
+  "de": "Ein Büro, das Menschen bei der Bewerbung im Ausland hilft, sammelt pro Person viele Dokumente, oft als Original und als Übersetzung. Sie kommen einzeln, mit unklaren Dateinamen oder als ein einziger Scan. Jemand muss sie öffnen, benennen, prüfen und nachfragen, was fehlt.",
+  "sr": "Kancelarija koja pomaže ljudima da se prijave za posao u inostranstvu skuplja mnogo dokumenata po osobi, često original i prevod. Stižu jedan po jedan, sa nejasnim imenima fajlova ili kao jedan sken. Neko mora da ih otvori, imenuje, proveri i zatraži ono što fali."
+ },
+ "ai_h": {
+  "en": "What the AI may and may not do",
+  "de": "Was die KI darf und was nicht",
+  "sr": "Šta AI sme, a šta ne"
+ },
+ "ai_p": {
+  "en": "It reads files, suggests a name and marks what someone should look at. It never rejects a document and never deletes a file. When a new version arrives, the old one stays.",
+  "de": "Sie liest Dateien, schlägt einen Namen vor und markiert, was jemand ansehen sollte. Sie lehnt kein Dokument ab und löscht keine Datei. Kommt eine neue Version, bleibt die alte erhalten.",
+  "sr": "Čita fajlove, predlaže ime i označava šta neko treba da pogleda. Nikad ne odbija dokument i ne briše fajl. Kad stigne nova verzija, stara ostaje."
+ },
+ "built_h": {
+  "en": "How it is built",
+  "de": "Wie es gebaut ist",
+  "sr": "Kako je napravljeno"
+ },
+ "built_p": {
+  "en": "The app runs in the browser, on a computer or a phone, on Google Apps Script and Google Drive. When something is missing, it reminds the person by e-mail, three times at most. A finished file can be printed as one PDF with a table of contents. I built it with Claude.",
+  "de": "Die App läuft im Browser, am Computer und am Handy, und nutzt Google Apps Script und Google Drive. Fehlt etwas, erinnert sie die Person per E-Mail, höchstens dreimal. Eine fertige Akte lässt sich als ein PDF mit Inhaltsverzeichnis drucken. Gebaut habe ich sie mit Claude.",
+  "sr": "Aplikacija radi u pregledaču, na računaru i telefonu, uz Google Apps Script i Google Drive. Kad nešto fali, podseća kandidata mejlom, najviše tri puta. Gotov dosije može da se odštampa kao jedan PDF sa sadržajem. Napravio sam je uz Claude."
+ },
+ "demo": {
+  "en": {
+   "person": {
+    "ok": "Complete",
+    "missing": "Documents missing",
+    "check": "Please check",
+    "sort": "Sort files"
+   },
+   "doc": {
+    "ok": "In order",
+    "missing": "Missing",
+    "check": "Note from the AI",
+    "sort": "Sorted by the AI"
+   },
+   "button": {
+    "ok": "Accept",
+    "missing": "Request again"
+   },
+   "by": {
+    "ok": "Accepted by you.",
+    "missing": "Requested again by you."
+   },
+   "log": {
+    "ok": "accepted",
+    "missing": "requested again"
+   },
+   "count": "# of # in order",
+   "people": [
+    {
+     "name": "Mira Example",
+     "docs": [
+      [
+       "Passport",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma, translation",
+       "ok",
+       ""
+      ],
+      [
+       "Criminal record certificate",
+       "check",
+       "Issued four months ago. Three months is the limit."
+      ],
+      [
+       "Language certificate B1",
+       "ok",
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "Jonas Sample",
+     "docs": [
+      [
+       "Passport",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma, translation",
+       "missing",
+       "Not received yet."
+      ],
+      [
+       "Criminal record certificate",
+       "ok",
+       ""
+      ],
+      [
+       "Language certificate B1",
+       "missing",
+       "Not received yet."
+      ]
+     ]
+    },
+    {
+     "name": "Alea Placeholder",
+     "docs": [
+      [
+       "Passport",
+       "ok",
+       ""
+      ],
+      [
+       "scan_0047.pdf",
+       "sort",
+       "Suggestion: diploma, pages 1 to 3. Please confirm.",
+       "Diploma"
+      ],
+      [
+       "Diploma, translation",
+       "ok",
+       ""
+      ],
+      [
+       "Criminal record certificate",
+       "ok",
+       ""
+      ],
+      [
+       "Language certificate B1",
+       "check",
+       "The name is spelled differently than in the passport."
+      ]
+     ]
+    },
+    {
+     "name": "Timo Testcase",
+     "docs": [
+      [
+       "Passport",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma, translation",
+       "ok",
+       ""
+      ],
+      [
+       "Criminal record certificate",
+       "ok",
+       ""
+      ],
+      [
+       "Language certificate B1",
+       "ok",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  "de": {
+   "person": {
+    "ok": "Vollständig",
+    "missing": "Unterlagen fehlen",
+    "check": "Bitte prüfen",
+    "sort": "Dateien zuordnen"
+   },
+   "doc": {
+    "ok": "In Ordnung",
+    "missing": "Fehlt",
+    "check": "Hinweis der KI",
+    "sort": "Von der KI zugeordnet"
+   },
+   "button": {
+    "ok": "Passt",
+    "missing": "Neu anfordern"
+   },
+   "by": {
+    "ok": "Von dir bestätigt.",
+    "missing": "Von dir neu angefordert."
+   },
+   "log": {
+    "ok": "bestätigt",
+    "missing": "neu angefordert"
+   },
+   "count": "# von # in Ordnung",
+   "people": [
+    {
+     "name": "Mira Beispiel",
+     "docs": [
+      [
+       "Reisepass",
+       "ok",
+       ""
+      ],
+      [
+       "Diplom",
+       "ok",
+       ""
+      ],
+      [
+       "Diplom, Übersetzung",
+       "ok",
+       ""
+      ],
+      [
+       "Strafregisterauszug",
+       "check",
+       "Vor vier Monaten ausgestellt. Erlaubt sind höchstens drei."
+      ],
+      [
+       "Sprachzertifikat B1",
+       "ok",
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "Jonas Muster",
+     "docs": [
+      [
+       "Reisepass",
+       "ok",
+       ""
+      ],
+      [
+       "Diplom",
+       "ok",
+       ""
+      ],
+      [
+       "Diplom, Übersetzung",
+       "missing",
+       "Noch nicht eingegangen."
+      ],
+      [
+       "Strafregisterauszug",
+       "ok",
+       ""
+      ],
+      [
+       "Sprachzertifikat B1",
+       "missing",
+       "Noch nicht eingegangen."
+      ]
+     ]
+    },
+    {
+     "name": "Alea Platzhalter",
+     "docs": [
+      [
+       "Reisepass",
+       "ok",
+       ""
+      ],
+      [
+       "scan_0047.pdf",
+       "sort",
+       "Vorschlag: Diplom, Seiten 1 bis 3. Bitte bestätigen.",
+       "Diplom"
+      ],
+      [
+       "Diplom, Übersetzung",
+       "ok",
+       ""
+      ],
+      [
+       "Strafregisterauszug",
+       "ok",
+       ""
+      ],
+      [
+       "Sprachzertifikat B1",
+       "check",
+       "Der Name ist anders geschrieben als im Reisepass."
+      ]
+     ]
+    },
+    {
+     "name": "Timo Testfall",
+     "docs": [
+      [
+       "Reisepass",
+       "ok",
+       ""
+      ],
+      [
+       "Diplom",
+       "ok",
+       ""
+      ],
+      [
+       "Diplom, Übersetzung",
+       "ok",
+       ""
+      ],
+      [
+       "Strafregisterauszug",
+       "ok",
+       ""
+      ],
+      [
+       "Sprachzertifikat B1",
+       "ok",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  "sr": {
+   "person": {
+    "ok": "Kompletno",
+    "missing": "Fale dokumenta",
+    "check": "Proveriti",
+    "sort": "Razvrstati fajlove"
+   },
+   "doc": {
+    "ok": "U redu",
+    "missing": "Fali",
+    "check": "Napomena AI-ja",
+    "sort": "AI je razvrstao"
+   },
+   "button": {
+    "ok": "U redu je",
+    "missing": "Zatraži ponovo"
+   },
+   "by": {
+    "ok": "Tvoja potvrda.",
+    "missing": "Zatraženo ponovo."
+   },
+   "log": {
+    "ok": "potvrđeno",
+    "missing": "zatraženo ponovo"
+   },
+   "count": "# od # u redu",
+   "people": [
+    {
+     "name": "Mira Primer",
+     "docs": [
+      [
+       "Pasoš",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma, prevod",
+       "ok",
+       ""
+      ],
+      [
+       "Uverenje o nekažnjavanju",
+       "check",
+       "Izdato pre četiri meseca. Dozvoljena su najviše tri."
+      ],
+      [
+       "Sertifikat nemačkog B1",
+       "ok",
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "Jovan Uzorak",
+     "docs": [
+      [
+       "Pasoš",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma, prevod",
+       "missing",
+       "Još nije stiglo."
+      ],
+      [
+       "Uverenje o nekažnjavanju",
+       "ok",
+       ""
+      ],
+      [
+       "Sertifikat nemačkog B1",
+       "missing",
+       "Još nije stiglo."
+      ]
+     ]
+    },
+    {
+     "name": "Ana Probna",
+     "docs": [
+      [
+       "Pasoš",
+       "ok",
+       ""
+      ],
+      [
+       "scan_0047.pdf",
+       "sort",
+       "Predlog: diploma, strane 1 do 3. Potvrdi.",
+       "Diploma"
+      ],
+      [
+       "Diploma, prevod",
+       "ok",
+       ""
+      ],
+      [
+       "Uverenje o nekažnjavanju",
+       "ok",
+       ""
+      ],
+      [
+       "Sertifikat nemačkog B1",
+       "check",
+       "Ime je napisano drugačije nego u pasošu."
+      ]
+     ]
+    },
+    {
+     "name": "Toma Izmišljeni",
+     "docs": [
+      [
+       "Pasoš",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma",
+       "ok",
+       ""
+      ],
+      [
+       "Diploma, prevod",
+       "ok",
+       ""
+      ],
+      [
+       "Uverenje o nekažnjavanju",
+       "ok",
+       ""
+      ],
+      [
+       "Sertifikat nemačkog B1",
+       "ok",
+       ""
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

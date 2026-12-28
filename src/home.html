@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="{{lang}}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="{{site}}bear.jpg">
+{{alternates}}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="{{up}}style.css">
+</head><body>
+<header><div><div class="lang" role="group" aria-label="{{language}}">{{switch}}</div><h1>{{h1}}</h1>
+<p>{{intro}}</p>
+<nav><a href="#films">{{nav_films}}</a><a href="#apps">{{nav_apps}}</a><a href="#games">{{nav_games}}</a></nav></div>
+<img src="{{up}}bear.jpg" alt="{{bear_alt}}"></header>
+<main>
+<section class="band" id="films"><h2>{{films_h}}</h2><p class="say">{{films_p}}</p>
+<div class="films">
+<article><video controls playsinline preload="none" poster="{{up}}rooster.jpg" src="{{up}}rooster.mp4" aria-label="{{rooster_t}}"></video><h3>{{rooster_t}}</h3><p>{{rooster_goal}}</p><p class="how">{{rooster_how}}</p></article>
+<article><video controls playsinline preload="none" poster="{{up}}bear.jpg" src="{{up}}bear.mp4" aria-label="{{bear_t}}"></video><h3>{{bear_t}}</h3><p>{{bear_goal}}</p><p class="how">{{bear_how}}</p><a href="https://youtube.com/shorts/o-lPmmbOonk">{{watch}}</a></article>
+<article><video controls playsinline preload="none" poster="{{up}}hushleaf.jpg" src="{{up}}hushleaf.mp4" aria-label="{{tea_t}}"></video><h3>{{tea_t}}</h3><p>{{tea_goal}}</p><p class="how">{{tea_how}}</p><a href="https://youtube.com/shorts/lAv27VYx7jA">{{watch}}</a></article>
+<article><video controls playsinline preload="none" poster="{{up}}star.jpg" src="{{up}}star.mp4" aria-label="{{star_t}}"></video><h3>{{star_t}}</h3><p>{{star_goal}}</p><p class="how">{{star_how}}</p><a href="https://youtube.com/shorts/XVtqQb4OelI">{{watch}}</a></article>
+</div></section>
+<section class="band alt" id="apps"><h2>{{apps_h}}</h2>
+<div class="app"><a href="documents/"><img src="{{up}}documents-{{shot}}.jpg" width="1200" height="580" alt="{{doc_alt}}"></a>
+<div><h3><a href="documents/">{{doc_t}}</a></h3><p>{{doc_goal}}</p><p class="how">{{doc_how}}</p></div></div>
+<p class="say" style="margin-top:56px">{{sites_p}}</p>
+<div class="sites">
+<article><img src="{{up}}galaterija.jpg" alt="{{gel_alt}}"><h3><a href="https://nebojsavukic.github.io/galaterija/">{{gel_t}}</a></h3><p>{{gel_goal}}</p></article>
+<article><img src="{{up}}vilarajicic.jpg" alt="{{villa_alt}}"><h3><a href="https://nebojsavukic.github.io/vilarajicic/">{{villa_t}}</a></h3><p>{{villa_goal}}</p></article>
+<article><img src="{{up}}deutsch-b1-b2.jpg" alt="{{deu_alt}}"><h3><a href="https://nebojsavukic.github.io/deutsch-b1-b2/">{{deu_t}}</a></h3><p>{{deu_goal}}</p></article>
+</div></section>
+<section class="band" id="games"><h2>{{games_h}}</h2><p class="say">{{games_p}}</p>
+<div class="games">
+<article><a class="shots" href="https://claude.ai/artifact/HQX81QDDZhsMGdWvXwKAGn" aria-label="{{play}} {{mom_t}}"><img src="{{up}}momcilo-meni.jpg" alt="{{mom_alt1}}"><img src="{{up}}momcilo-igra.jpg" alt="{{mom_alt2}}"></a><h3>{{mom_t}}</h3><p>{{mom_goal}}</p><p class="how">{{mom_how}}</p></article>
+<article><a class="shots" href="https://claude.ai/artifact/Jbhzs2h67yiXMT3P7p6JjJ" aria-label="{{play}} {{arena_t}}"><img src="{{up}}arena-meni.jpg" alt="{{arena_alt1}}"><img src="{{up}}arena-igra.jpg" alt="{{arena_alt2}}"></a><h3>{{arena_t}}</h3><p>{{arena_goal}}</p><p class="how">{{arena_how}}</p></article>
+</div></section>
+<section class="band alt"><h2>{{work_h}}</h2><p class="say">{{work_p}}</p><p class="say"><a href="https://www.youtube.com/@NebojsaVukic-AIVideo">{{channel}}</a></p></section>
+</main></body></html>
