@@ -169,21 +169,6 @@
   "de": "Ein Eissalon in Feldbach. Das Ziel war eine Seite, die Gäste auf Deutsch, Englisch oder Kroatisch lesen können.",
   "sr": "Poslastičarnica sladoleda u Feldbahu, u Austriji. Cilj je bio sajt koji gosti čitaju na nemačkom, engleskom ili hrvatskom."
  },
- "villa_t": {
-  "en": "Villa Rajčić",
-  "de": "Villa Rajčić",
-  "sr": "Vila Rajčić"
- },
- "villa_alt": {
-  "en": "Home page of the Villa Rajčić website",
-  "de": "Startseite der Website Villa Rajčić",
-  "sr": "Početna strana sajta Vile Rajčić"
- },
- "villa_goal": {
-  "en": "A demo for a wedding and event venue in Kragujevac, Serbia. The aim was to show the place before the first visit.",
-  "de": "Eine Demo für eine Hochzeits- und Eventlocation in Kragujevac, Serbien. Das Ziel war, den Ort schon vor dem ersten Besuch zu zeigen.",
-  "sr": "Demo za salu za svadbe i proslave u Kragujevcu. Cilj je bio da se mesto vidi pre prvog dolaska."
- },
  "deu_t": {
   "en": "Deutsch B1–B2",
   "de": "Deutsch B1–B2",
@@ -278,5 +263,20 @@
   "en": "More on my YouTube channel",
   "de": "Mehr auf meinem YouTube-Kanal",
   "sr": "Još na mom YouTube kanalu"
+ },
+ "fence_t": {
+  "en": "SZTR Filipović in 3D",
+  "de": "SZTR Filipović in 3D",
+  "sr": "SZTR Filipović u 3D-u"
+ },
+ "fence_alt": {
+  "en": "A 3D yard with a house, a green fence and a gate",
+  "de": "Ein 3D-Grundstück mit Haus, grünem Zaun und Tor",
+  "sr": "Dvorište u 3D-u sa kućom, zelenom ogradom i kapijom"
+ },
+ "fence_goal": {
+  "en": "A fence maker in Kragujevac, Serbia. The fence builds itself as you scroll, and you can switch between three kinds. The yard is modelled in Blender. In Serbian.",
+  "de": "Ein Zaunbauer in Kragujevac, Serbien. Beim Scrollen baut sich der Zaun auf, und man kann zwischen drei Arten wechseln. Das Grundstück ist in Blender modelliert. Auf Serbisch.",
+  "sr": "Proizvođač ograda iz Kragujevca. Ograda se sklapa dok skroluješ, a možeš da biraš između tri vrste. Dvorište je modelovano u Blenderu."
  }
 }
