@@ -65,3 +65,8 @@ header{overflow:clip}header img{animation:settle 1.4s both cubic-bezier(.2,.7,.2
 }
 @keyframes rise{from{opacity:0;translate:0 28px}}
 @keyframes settle{from{scale:1.07}}
+.toolh{margin-top:clamp(36px,5vw,60px)}
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(20px,3vw,40px);margin-top:20px}
+.tools h4{margin:0;padding-top:14px;border-top:2px solid var(--ink);font-size:17px}.tools dl{margin:12px 0 0;display:grid;gap:12px}
+.tools dt{font-weight:700;font-size:20px;line-height:1.2}.tools dd{margin:2px 0 0;font-size:15px}
+@media(max-width:1000px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.tools{grid-template-columns:1fr}}

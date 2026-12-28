@@ -240,9 +240,9 @@
   "sr": "Kako radim"
  },
  "work_p": {
-  "en": "For a video, I write the script, make still images first, and animate them only once the images are right. Then I edit, add sound and set the captions. My tools are Higgsfield, Seedance and Claude.",
-  "de": "Für ein Video schreibe ich das Drehbuch und mache zuerst Standbilder. Erst wenn die Bilder stimmen, werden sie animiert. Danach kommen Schnitt, Ton und Untertitel. Meine Werkzeuge sind Higgsfield, Seedance und Claude.",
-  "sr": "Za video prvo napišem scenario i napravim slike. Tek kad su slike dobre, animiram ih. Posle toga dolaze montaža, zvuk i titlovi. Alati su mi Higgsfield, Seedance i Claude."
+  "en": "For a video, I write the script, make still images first, and animate them only once the images are right. Then I edit, add sound and set the captions.",
+  "de": "Für ein Video schreibe ich das Drehbuch und mache zuerst Standbilder. Erst wenn die Bilder stimmen, werden sie animiert. Danach kommen Schnitt, Ton und Untertitel.",
+  "sr": "Za video prvo napišem scenario i napravim slike. Tek kad su slike dobre, animiram ih. Posle toga dolaze montaža, zvuk i titlovi."
  },
  "channel": {
   "en": "More on my YouTube channel",
@@ -458,5 +458,100 @@
   "en": "My own project, still in progress and not public yet.",
   "de": "Eigenes Projekt, noch in Arbeit und nicht öffentlich.",
   "sr": "Moj projekat, još je u izradi i nije javan."
+ },
+ "tools_h": {
+  "en": "Tools I use",
+  "de": "Meine Werkzeuge",
+  "sr": "Alati koje koristim"
+ },
+ "tg_video": {
+  "en": "Video",
+  "de": "Video",
+  "sr": "Video"
+ },
+ "tg_three": {
+  "en": "3D",
+  "de": "3D",
+  "sr": "3D"
+ },
+ "tg_code": {
+  "en": "Apps and websites",
+  "de": "Apps und Websites",
+  "sr": "Aplikacije i sajtovi"
+ },
+ "tg_post": {
+  "en": "Publishing",
+  "de": "Veröffentlichen",
+  "sr": "Objavljivanje"
+ },
+ "tool_higgsfield": {
+  "en": "images and clips",
+  "de": "Bilder und Clips",
+  "sr": "slike i klipovi"
+ },
+ "tool_seedance": {
+  "en": "animating the images",
+  "de": "Bilder animieren",
+  "sr": "animiranje slika"
+ },
+ "tool_kokoro": {
+  "en": "Lana’s voice",
+  "de": "Lanas Stimme",
+  "sr": "Lanin glas"
+ },
+ "tool_ffmpeg": {
+  "en": "editing, sound and captions",
+  "de": "Schnitt, Ton und Untertitel",
+  "sr": "montaža, zvuk i titlovi"
+ },
+ "tool_blender": {
+  "en": "models for the 3D website",
+  "de": "Modelle für die 3D-Website",
+  "sr": "modeli za 3D sajt"
+ },
+ "tool_threejs": {
+  "en": "3D in the browser, for the website and a game",
+  "de": "3D im Browser, für Website und Spiel",
+  "sr": "3D u pregledaču, za sajt i igricu"
+ },
+ "tool_claude": {
+  "en": "writing code and testing",
+  "de": "Code schreiben und testen",
+  "sr": "pisanje koda i testiranje"
+ },
+ "tool_react": {
+  "en": "the QR menu",
+  "de": "die QR-Speisekarte",
+  "sr": "QR meni"
+ },
+ "tool_supabase": {
+  "en": "database and sign-in",
+  "de": "Datenbank und Anmeldung",
+  "sr": "baza i prijava korisnika"
+ },
+ "tool_googleappsscript": {
+  "en": "the document app",
+  "de": "die App für Unterlagen",
+  "sr": "aplikacija za dokumenta"
+ },
+ "tool_github": {
+  "en": "storing code and hosting websites",
+  "de": "Code speichern, Websites hosten",
+  "sr": "čuvanje koda i objava sajtova"
+ },
+ "tool_youtube": {
+  "en": "short films",
+  "de": "kurze Filme",
+  "sr": "kratki filmovi"
+ },
+ "tool_linkedin": {
+  "en": "posts about my work",
+  "de": "Beiträge über meine Arbeiten",
+  "sr": "objave o mojim radovima"
+ },
+ "tool_buffer": {
+  "en": "scheduling Lana’s posts",
+  "de": "Lanas Beiträge planen",
+  "sr": "zakazivanje Laninih objava"
  }
 }
