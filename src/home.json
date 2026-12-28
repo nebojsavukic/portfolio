@@ -350,59 +350,9 @@
   "sr": "Automatizacija"
  },
  "auto_p": {
-  "en": "Four pieces of routine work that my projects take over.",
-  "de": "Vier Routineaufgaben, die meine Projekte übernehmen.",
-  "sr": "Četiri rutinska posla koja moji projekti preuzimaju."
- },
- "auto1_t": {
-  "en": "A file arrives",
-  "de": "Eine Datei kommt an",
-  "sr": "Stigne fajl"
- },
- "auto1": {
-  "en": "AI reads it, suggests a name and marks anything that looks wrong. Then it waits for a person to confirm.",
-  "de": "Die KI liest sie, schlägt einen Namen vor und markiert, was nicht stimmt. Dann wartet sie auf die Bestätigung durch einen Menschen.",
-  "sr": "AI ga pročita, predloži ime i označi ono što ne štima. Zatim čeka da čovek potvrdi."
- },
- "auto2_t": {
-  "en": "A document is missing",
-  "de": "Ein Dokument fehlt",
-  "sr": "Fali dokument"
- },
- "auto2": {
-  "en": "The applicant gets a reminder by e-mail. After three reminders it stops.",
-  "de": "Die Person bekommt eine Erinnerung per E-Mail. Nach drei Erinnerungen ist Schluss.",
-  "sr": "Kandidat dobija podsetnik mejlom. Posle tri podsetnika slanje prestaje."
- },
- "auto3_t": {
-  "en": "A dish is sold out",
-  "de": "Ein Gericht ist aus",
-  "sr": "Jelo je rasprodato"
- },
- "auto3": {
-  "en": "One tap in the admin area, and the menu open on a guest’s phone updates itself, usually within 20 seconds.",
-  "de": "Ein Tipp in der Verwaltung, und die Speisekarte am Handy des Gastes aktualisiert sich selbst, meist innerhalb von 20 Sekunden.",
-  "sr": "Jedan dodir u administraciji i meni otvoren na telefonu gosta sam se osveži, najčešće za 20 sekundi."
- },
- "auto4_t": {
-  "en": "Every night",
-  "de": "Jede Nacht",
-  "sr": "Svake noći"
- },
- "auto4": {
-  "en": "The database is copied, encrypted and kept for 90 days. All 114 nightly runs from 5 September to 28 December 2026 succeeded. I also tested restoring a copy to an empty database.",
-  "de": "Die Datenbank wird kopiert, verschlüsselt und 90 Tage aufbewahrt. Alle 114 nächtlichen Läufe vom 5. September bis 28. Dezember 2026 waren erfolgreich. Auch das Wiederherstellen in einer leeren Datenbank ist getestet.",
-  "sr": "Baza se kopira, šifruje i čuva 90 dana. Svih 114 noćnih kopiranja od 5. septembra do 28. decembra 2026. je uspelo. Isprobano je i vraćanje kopije u praznu bazu."
- },
- "auto_doc": {
-  "en": "Document app",
-  "de": "App für Unterlagen",
-  "sr": "Aplikacija za dokumenta"
- },
- "auto_menu": {
-  "en": "QR menu for restaurants, my own project, not public yet",
-  "de": "QR-Speisekarte für Restaurants, eigenes Projekt, noch nicht öffentlich",
-  "sr": "QR meni za restorane, moj projekat, još nije javan"
+  "en": "Automation means a program does a routine job by itself, so a person no longer has to. Three examples from my projects.",
+  "de": "Automatisierung heißt: Ein Programm erledigt eine Routinearbeit von selbst, damit es kein Mensch mehr tun muss. Drei Beispiele aus meinen Projekten.",
+  "sr": "Automatizacija znači da program sam uradi rutinski posao, pa čovek više ne mora. Evo tri primera iz mojih projekata."
  },
  "sites_h": {
   "en": "Websites",
@@ -423,5 +373,90 @@
   "en": "Play video",
   "de": "Video abspielen",
   "sr": "Pusti video"
+ },
+ "auto_was": {
+  "en": "By hand",
+  "de": "Von Hand",
+  "sr": "Ranije ručno"
+ },
+ "auto_now": {
+  "en": "Now by itself",
+  "de": "Jetzt von selbst",
+  "sr": "Sada samo"
+ },
+ "auto1_t": {
+  "en": "Sorting documents",
+  "de": "Unterlagen sortieren",
+  "sr": "Razvrstavanje dokumenata"
+ },
+ "auto1_where": {
+  "en": "In an office, with the document app",
+  "de": "Im Büro, mit der App für Unterlagen",
+  "sr": "U kancelariji, uz aplikaciju za dokumenta"
+ },
+ "auto1_was": {
+  "en": "Someone opens every scan, works out what it is, renames it and checks it.",
+  "de": "Jemand öffnet jeden Scan, findet heraus, was es ist, benennt ihn um und prüft ihn.",
+  "sr": "Neko otvara svaki sken, gleda šta je to, menja mu ime i proverava ga."
+ },
+ "auto1_now": {
+  "en": "AI reads the file, suggests a name and marks what looks wrong. A person only confirms.",
+  "de": "Die KI liest die Datei, schlägt einen Namen vor und markiert, was nicht stimmt. Ein Mensch bestätigt nur noch.",
+  "sr": "AI pročita fajl, predloži ime i označi šta ne štima. Čovek samo potvrdi."
+ },
+ "auto2_t": {
+  "en": "Asking for what is missing",
+  "de": "Fehlendes nachfordern",
+  "sr": "Traženje onoga što fali"
+ },
+ "auto2_where": {
+  "en": "In an office, with the document app",
+  "de": "Im Büro, mit der App für Unterlagen",
+  "sr": "U kancelariji, uz aplikaciju za dokumenta"
+ },
+ "auto2_was": {
+  "en": "Someone keeps a list of who still owes what and writes the e-mails.",
+  "de": "Jemand führt eine Liste, bei wem noch etwas fehlt, und schreibt die E-Mails.",
+  "sr": "Neko vodi spisak kome šta fali i piše mejlove."
+ },
+ "auto2_now": {
+  "en": "The app sees what is missing and sends the reminder, three times at most.",
+  "de": "Die App sieht, was fehlt, und schickt die Erinnerung, höchstens dreimal.",
+  "sr": "Aplikacija vidi šta fali i sama pošalje podsetnik, najviše tri puta."
+ },
+ "auto3_t": {
+  "en": "Keeping the menu up to date",
+  "de": "Die Speisekarte aktuell halten",
+  "sr": "Ažuriranje jelovnika"
+ },
+ "auto3_where": {
+  "en": "In a restaurant, with the QR menu",
+  "de": "Im Restaurant, mit der QR-Speisekarte",
+  "sr": "U restoranu, uz QR meni"
+ },
+ "auto3_was": {
+  "en": "The owner reprints the menu for every new price, and the waiter explains at each table what has run out.",
+  "de": "Für jeden neuen Preis wird die Karte neu gedruckt, und am Tisch wird erklärt, was aus ist.",
+  "sr": "Vlasnik štampa nov jelovnik za svaku novu cenu, a konobar za svakim stolom objašnjava čega nema."
+ },
+ "auto3_now": {
+  "en": "The owner changes it once, and the menu on every guest’s phone updates itself.",
+  "de": "Eine Änderung genügt, und die Karte auf den Handys aller Gäste aktualisiert sich selbst.",
+  "sr": "Vlasnik to promeni jednom, a meni se sam osveži na telefonu svakog gosta."
+ },
+ "menu_t": {
+  "en": "A QR menu for restaurants",
+  "de": "Eine QR-Speisekarte für Restaurants",
+  "sr": "QR meni za restorane"
+ },
+ "menu_p": {
+  "en": "Guests scan a code at the table and read the menu on their phone, in German or Serbian, with allergens. The owner changes dishes and prices without a programmer.",
+  "de": "Gäste scannen am Tisch einen Code und lesen die Karte am Handy, auf Deutsch oder Serbisch, mit Allergenen. Gerichte und Preise lassen sich ohne Programmierer ändern.",
+  "sr": "Gost skenira kod na stolu i čita meni na telefonu, na nemačkom ili srpskom, sa alergenima. Vlasnik menja jela i cene bez programera."
+ },
+ "menu_how": {
+  "en": "My own project, still in progress and not public yet.",
+  "de": "Eigenes Projekt, noch in Arbeit und nicht öffentlich.",
+  "sr": "Moj projekat, još je u izradi i nije javan."
  }
 }
