@@ -425,9 +425,9 @@
   "sr": "Aplikacija vidi šta fali i sama pošalje podsetnik, najviše tri puta."
  },
  "auto3_t": {
-  "en": "Keeping the menu up to date",
-  "de": "Die Speisekarte aktuell halten",
-  "sr": "Ažuriranje jelovnika"
+  "en": "Telling guests what has run out",
+  "de": "Sagen, was ausverkauft ist",
+  "sr": "Šta je rasprodato"
  },
  "auto3_where": {
   "en": "In a restaurant, with the QR menu",
@@ -435,14 +435,14 @@
   "sr": "U restoranu, uz QR meni"
  },
  "auto3_was": {
-  "en": "The owner reprints the menu for every new price, and the waiter explains at each table what has run out.",
-  "de": "Für jeden neuen Preis wird die Karte neu gedruckt, und am Tisch wird erklärt, was aus ist.",
-  "sr": "Vlasnik štampa nov jelovnik za svaku novu cenu, a konobar za svakim stolom objašnjava čega nema."
+  "en": "The waiter explains at every table which dish has run out.",
+  "de": "An jedem Tisch wird erklärt, welches Gericht aus ist.",
+  "sr": "Konobar za svakim stolom objašnjava kog jela više nema."
  },
  "auto3_now": {
-  "en": "The owner changes it once, and the menu on every guest’s phone updates itself.",
-  "de": "Eine Änderung genügt, und die Karte auf den Handys aller Gäste aktualisiert sich selbst.",
-  "sr": "Vlasnik to promeni jednom, a meni se sam osveži na telefonu svakog gosta."
+  "en": "The owner marks the dish as sold out once, and the menu on the guests’ phones updates itself.",
+  "de": "Das Gericht wird einmal als ausverkauft markiert, und die Karte auf den Handys der Gäste aktualisiert sich selbst.",
+  "sr": "Vlasnik jednom označi da je jelo rasprodato, a meni se sam osveži na telefonima gostiju."
  },
  "menu_t": {
   "en": "A QR menu for restaurants",
@@ -450,9 +450,9 @@
   "sr": "QR meni za restorane"
  },
  "menu_p": {
-  "en": "Guests scan a code at the table and read the menu on their phone, in German or Serbian, with allergens. The owner changes dishes and prices without a programmer.",
-  "de": "Gäste scannen am Tisch einen Code und lesen die Karte am Handy, auf Deutsch oder Serbisch, mit Allergenen. Gerichte und Preise lassen sich ohne Programmierer ändern.",
-  "sr": "Gost skenira kod na stolu i čita meni na telefonu, na nemačkom ili srpskom, sa alergenima. Vlasnik menja jela i cene bez programera."
+  "en": "Guests scan a code at the table and read the menu on their phone, in German or Serbian, with allergens. The owner adds dishes and marks what is sold out without a programmer.",
+  "de": "Gäste scannen am Tisch einen Code und lesen die Karte am Handy, auf Deutsch oder Serbisch, mit Allergenen. Neue Gerichte eintragen und Ausverkauftes markieren geht ohne Programmierer.",
+  "sr": "Gost skenira kod na stolu i čita meni na telefonu, na nemačkom ili srpskom, sa alergenima. Vlasnik dodaje jela i označava šta je rasprodato, bez programera."
  },
  "menu_how": {
   "en": "My own project, still in progress and not public yet.",
