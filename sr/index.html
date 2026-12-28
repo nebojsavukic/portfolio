@@ -12,7 +12,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&display=swap">
 <link rel="stylesheet" href="../style.css">
 </head><body>
-<header><div><div class="lang" role="group" aria-label="Jezik"><a href="../" hreflang="en" lang="en">English</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../sr/" hreflang="sr" lang="sr" aria-current="page">Srpski</a></div><h1>Poslao sam medveda u kozmetički salon.</h1>
+<div class="bar"><a class="me" href="#top">Nebojša Vukić</a><nav class="lang" aria-label="Jezik"><a href="../" hreflang="en" lang="en">English</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../sr/" hreflang="sr" lang="sr" aria-current="page">Srpski</a></nav></div>
+<header id="top"><div><h1>Poslao sam medveda u kozmetički salon.</h1>
 <p>Ja sam Nebojša Vukić. Pravim kratke AI video-snimke, od ideje i scenarija do montaže, zvuka i titlova. Pravim i aplikacije, sajtove i igrice za pregledač.</p>
 <nav><a href="#films">Pogledaj video-snimke</a><a href="#apps">Aplikacije i sajtovi</a><a href="#games">Igraj igrice</a></nav></div>
 <img src="../bear.jpg" alt="Krupni kadar iznenađenog mrkog medveda u roze salonu"></header>
@@ -40,4 +41,11 @@
 <article><a class="shots" href="https://claude.ai/artifact/Jbhzs2h67yiXMT3P7p6JjJ" aria-label="Igraj: Arena Bum"><img src="../arena-meni.jpg" alt="Početni ekran sa tri heroja"><img src="../arena-igra.jpg" alt="Igra: robot se bori sa bosom petog nivoa"></a><h3>Arena Bum</h3><p>Šarena borba u areni sa tri heroja, talasima neprijatelja, bosovima i olujom koja se stalno sužava.</p><p class="how">Sve se crta u pregledaču dok igraš. Napravljeno uz Claude.</p></article>
 </div></section>
 <section class="band alt"><h2>Kako radim</h2><p class="say">Za video prvo napišem scenario i napravim slike. Tek kad su slike dobre, animiram ih. Posle toga dolaze montaža, zvuk i titlovi. Alati su mi Higgsfield, Seedance i Claude.</p><p class="say"><a href="https://www.youtube.com/@NebojsaVukic-AIVideo">Još na mom YouTube kanalu</a></p></section>
-</main></body></html>
+</main><script>
+// Switching language keeps the reader in the same section.
+document.querySelectorAll(".lang a").forEach(a => a.addEventListener("click", () => {
+  const seen = [...document.querySelectorAll("section[id]")].filter(s => s.getBoundingClientRect().top < innerHeight / 2).pop();
+  a.hash = seen ? seen.id : "";
+}));
+</script>
+</body></html>

@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&display=swap">
 <link rel="stylesheet" href="{{up}}style.css">
 </head><body>
-<header><div><div class="lang" role="group" aria-label="{{language}}">{{switch}}</div><h1>{{h1}}</h1>
+<div class="bar"><a class="me" href="#top">Nebojša Vukić</a><nav class="lang" aria-label="{{language}}">{{switch}}</nav></div>
+<header id="top"><div><h1>{{h1}}</h1>
 <p>{{intro}}</p>
 <nav><a href="#films">{{nav_films}}</a><a href="#apps">{{nav_apps}}</a><a href="#games">{{nav_games}}</a></nav></div>
 <img src="{{up}}bear.jpg" alt="{{bear_alt}}"></header>
@@ -38,4 +39,11 @@
 <article><a class="shots" href="https://claude.ai/artifact/Jbhzs2h67yiXMT3P7p6JjJ" aria-label="{{play}} {{arena_t}}"><img src="{{up}}arena-meni.jpg" alt="{{arena_alt1}}"><img src="{{up}}arena-igra.jpg" alt="{{arena_alt2}}"></a><h3>{{arena_t}}</h3><p>{{arena_goal}}</p><p class="how">{{arena_how}}</p></article>
 </div></section>
 <section class="band alt"><h2>{{work_h}}</h2><p class="say">{{work_p}}</p><p class="say"><a href="https://www.youtube.com/@NebojsaVukic-AIVideo">{{channel}}</a></p></section>
-</main></body></html>
+</main><script>
+// Switching language keeps the reader in the same section.
+document.querySelectorAll(".lang a").forEach(a => a.addEventListener("click", () => {
+  const seen = [...document.querySelectorAll("section[id]")].filter(s => s.getBoundingClientRect().top < innerHeight / 2).pop();
+  a.hash = seen ? seen.id : "";
+}));
+</script>
+</body></html>

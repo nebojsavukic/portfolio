@@ -12,7 +12,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head><body>
-<header><div><div class="lang" role="group" aria-label="Language"><a href="" hreflang="en" lang="en" aria-current="page">English</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="sr/" hreflang="sr" lang="sr">Srpski</a></div><h1>I sent a bear to a beauty salon.</h1>
+<div class="bar"><a class="me" href="#top">Nebojša Vukić</a><nav class="lang" aria-label="Language"><a href="" hreflang="en" lang="en" aria-current="page">English</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="sr/" hreflang="sr" lang="sr">Srpski</a></nav></div>
+<header id="top"><div><h1>I sent a bear to a beauty salon.</h1>
 <p>I&#x27;m Nebojša Vukić. I make short AI videos, from the idea and script to the edit, sound and captions, and I build apps, websites and browser games.</p>
 <nav><a href="#films">Watch the videos</a><a href="#apps">Apps and websites</a><a href="#games">Play the games</a></nav></div>
 <img src="bear.jpg" alt="Close-up of a surprised brown bear in a pink beauty salon"></header>
@@ -40,4 +41,11 @@
 <article><a class="shots" href="https://claude.ai/artifact/Jbhzs2h67yiXMT3P7p6JjJ" aria-label="Play Arena Bum"><img src="arena-meni.jpg" alt="Title screen with the three heroes"><img src="arena-igra.jpg" alt="Gameplay: the robot hero fights the level five boss"></a><h3>Arena Bum</h3><p>A colourful brawler with three heroes, waves of enemies, bosses and a storm that keeps closing in.</p><p class="how">Drawn in the browser as you play. Made with Claude.</p></article>
 </div></section>
 <section class="band alt"><h2>How I work</h2><p class="say">For a video, I write the script, make still images first, and animate them only once the images are right. Then I edit, add sound and set the captions. My tools are Higgsfield, Seedance and Claude.</p><p class="say"><a href="https://www.youtube.com/@NebojsaVukic-AIVideo">More on my YouTube channel</a></p></section>
-</main></body></html>
+</main><script>
+// Switching language keeps the reader in the same section.
+document.querySelectorAll(".lang a").forEach(a => a.addEventListener("click", () => {
+  const seen = [...document.querySelectorAll("section[id]")].filter(s => s.getBoundingClientRect().top < innerHeight / 2).pop();
+  a.hash = seen ? seen.id : "";
+}));
+</script>
+</body></html>
